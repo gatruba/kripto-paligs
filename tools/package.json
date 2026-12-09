@@ -1,0 +1,8 @@
+{
+  "name": "kripto-paligs-snapshot",
+  "private": true,
+  "dependencies": {
+    "puppeteer-core": "23.11.1",
+    "qrcode": "1.5.4"
+  }
+}

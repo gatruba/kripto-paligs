@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.work/
+_site/
+jev-key.json
