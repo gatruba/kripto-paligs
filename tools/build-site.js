@@ -15,7 +15,7 @@ for (const f of ['hosted.js', 'sw.js', 'manifest.json']) fs.copyFileSync(path.jo
 let html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 html = html.replace(/<script src="[^"]+"><\/script>\s*/g, '').replace('</body>', '<script src="hosted.js"></script>\n</body>');
 html = html.replace(/<meta http-equiv="Content-Security-Policy" content="[^"]*">/,
-  `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://api.coingecko.com https://api.binance.com https://data-api.binance.vision https://translate.googleapis.com https://api.frankfurter.dev">`);
+  `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://api.coingecko.com https://api.binance.com https://data-api.binance.vision https://translate.googleapis.com https://api.frankfurter.dev https://api.dexscreener.com">`);
 if (!html.includes('rel="manifest"')) html = html.replace('</head>', '<link rel="manifest" href="manifest.json">\n<meta name="theme-color" content="#0a0e16">\n</head>');
 fs.writeFileSync(path.join(OUT, 'index.html'), html);
 

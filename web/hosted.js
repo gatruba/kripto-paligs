@@ -6,7 +6,7 @@
 (function () {
   window.IS_WEB = true;
   window.KP_HOSTED = true;
-  const DIRECT = new Set(['api.coingecko.com', 'api.binance.com', 'data-api.binance.vision', 'translate.googleapis.com', 'api.frankfurter.dev']);
+  const DIRECT = new Set(['api.coingecko.com', 'api.binance.com', 'data-api.binance.vision', 'translate.googleapis.com', 'api.frankfurter.dev', 'api.dexscreener.com']);
   const kpKey = (u) => {
     let a = 0x811c9dc5, b = 0x9e3779b9;
     for (let i = 0; i < u.length; i++) { const c = u.charCodeAt(i); a = Math.imul(a ^ c, 0x01000193); b = Math.imul(b ^ c, 0x5bd1e995); }
@@ -77,6 +77,8 @@
         ls.set('kpd_' + k, { at: Date.now(), v });
       },
     };
+    // one-time: add newly added coins to pins the phone already has
+    if (!ls.get('kp_mig_ecx')) { const p = ls.get('kps_kp_pins'); if (Array.isArray(p) && !p.includes('ecash-ecx')) { p.push('ecash-ecx'); ls.set('kps_kp_pins', p); } ls.set('kp_mig_ecx', 1); }
     const jb = document.getElementById('jevBtn');
     if (jb) jb.style.display = 'none';
     for (const s of ['app.js', 'detail.js', 'research.js', 'news.js']) await load(s);

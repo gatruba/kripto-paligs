@@ -165,7 +165,7 @@ async function refresh() {
     const base = `${CG}/coins/markets?order=${order}&per_page=100&page=1${qs}`;
     const [usd, eur] = await Promise.all([getJSON(base + '&vs_currency=usd'), getJSON(base + '&vs_currency=eur')]);
     const have = new Set(usd.map((c) => c.id));
-    const missing = [...state.pins].filter((id) => !have.has(id) && !id.startsWith('stk-'));
+    const missing = [...state.pins].filter((id) => !have.has(id) && !id.startsWith('stk-') && id !== ECX_ID);
     if (missing.length) {
       const q = `${CG}/coins/markets?ids=${missing.map(encodeURIComponent).join(',')}${qs}`;
       const [mu, me] = await Promise.all([getJSON(q + '&vs_currency=usd'), getJSON(q + '&vs_currency=eur')]);
@@ -173,6 +173,7 @@ async function refresh() {
       usd.push(...mu);
       eur.push(...me);
     }
+    try { const x = await fetchEcx(usd, eur); if (x) { usd.push(x.usd); eur.push(x.eur); } } catch (e) { console.warn('ecx', e); }
     state.coins = usd;
     state.eur = Object.fromEntries(eur.map((c) => [c.id, c]));
     state.updatedAt = Date.now();
@@ -195,6 +196,27 @@ async function refresh() {
   }
   await refreshStocks();
   periodSideLoad();
+}
+
+// eCash (ECX), Paul Sztorc's Bitcoin fork (Oct 2026): not priced on CoinGecko, so take the wrapped ECX price on Solana from DexScreener
+const ECX_ID = 'ecash-ecx';
+const ECX_TOKEN = '6ombVv3YMs9qpx1QkycD9XW8HKSfv7vGrCFX3cxCYMVY';
+const ECX_IMG = 'https://coin-images.coingecko.com/coins/images/102178573/large/ecash-logo-amber_%285%29_3_%281%29.png';
+async function fetchEcx(usd, eur) {
+  const j = await getJSON('https://api.dexscreener.com/tokens/v1/solana/' + ECX_TOKEN);
+  const p = (Array.isArray(j) ? j : []).sort((x, y) => (y.liquidity?.usd || 0) - (x.liquidity?.usd || 0))[0];
+  const price = p ? +p.priceUsd : 0;
+  if (!price) return null;
+  const btc = usd.find((c) => c.id === 'bitcoin'), btcE = eur.find((c) => c.id === 'bitcoin');
+  const fx = btc && btcE ? btcE.current_price / btc.current_price : 0.86;
+  const supply = btc?.circulating_supply || 2e7; // every BTC holder got 1 ECX per BTC
+  const row = {
+    id: ECX_ID, symbol: 'ecx', name: 'eCash (ECX)', image: ECX_IMG, _extra: true,
+    current_price: price, market_cap: price * supply, total_volume: p.volume?.h24 ?? null, circulating_supply: supply,
+    price_change_percentage_24h_in_currency: p.priceChange?.h24 ?? null, price_change_percentage_1h_in_currency: p.priceChange?.h1 ?? null,
+    last_updated: new Date().toISOString(),
+  };
+  return { usd: row, eur: { ...row, current_price: price * fx, market_cap: row.market_cap * fx, total_volume: row.total_volume == null ? null : row.total_volume * fx } };
 }
 
 function periodSideLoad() {

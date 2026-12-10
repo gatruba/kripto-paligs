@@ -21,7 +21,7 @@ const ALLOWED_HOSTS = new Set([
   'api.coingecko.com', 'api.binance.com', 'data-api.binance.vision', 'api.kraken.com', 'api.frankfurter.app',
   'api.nasdaq.com', 'query1.finance.yahoo.com', 'cointelegraph.com', 'decrypt.co', 'www.coindesk.com',
   'news.google.com', 'translate.googleapis.com',
-  'delvingbitcoin.org', 'ethresear.ch', 'eprint.iacr.org', 'hackaday.com', 'hnrss.org', 'forum.zcashcommunity.com',
+  'delvingbitcoin.org', 'ethresear.ch', 'eprint.iacr.org', 'hackaday.com', 'hnrss.org', 'forum.zcashcommunity.com', 'api.dexscreener.com',
 ]);
 const SETTING_KEYS = new Set(['kp_pins', 'kp_cur', 'kp_period', 'kp_order', 'kp_volp', 'kp_stocks', 'kp_news_seen', 'kp_newslang']);
 const DATA_KEYS = new Set(['kp_cache_v1', 'kp_hist_v1', 'kp_vol_v1', 'kp_fx_v1', 'kp_stk_v1', 'kp_news_v1']);
