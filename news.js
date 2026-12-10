@@ -27,6 +27,27 @@ const IMPORTANT = [
   ['Tarifi / sankcijas', /\b(tariffs?|trade war|export (bans?|controls?)|sanctions?|embargo)\b/i],
   ['Liela cenas kustība', /\b(plunge[sd]?|plummet\w*|crash(es|ed)?|soar(s|ed)?|skyrocket\w*|record high|all-time high|tumble[sd]?|surge[sd]?|\d{2,}% (drop|fall|jump|gain))\b/i],
 ];
+// technology that will change crypto (quantum, cryptography, zero-knowledge, protocol upgrades, AI agents)
+const TECH_RE = /\b(quantum|post-quantum|qubits?|zero-knowledge|zk-?(snarks?|starks?|proofs?|rollups?)|cryptograph\w*|BIP-?\d+|EIP-?\d+|hard fork|soft fork|protocol upgrade|layer[- ]?2|rollups?|AI agents?|privacy tech\w*)\b/i;
+const TECH_Q = [
+  '("quantum computing" OR "quantum computer") (bitcoin OR crypto OR encryption OR cryptography) when:7d',
+  '("post-quantum" OR "quantum-resistant" OR "quantum-safe") when:7d',
+  '(quantum computer breakthrough OR qubits) when:7d',
+  '("zero-knowledge" OR "zk proof" OR zkSNARK OR "ZK rollup") when:7d',
+  '(Zcash OR Monero OR "privacy coin" OR "private transactions") technology when:7d',
+  '(bitcoin OR ethereum) (upgrade OR BIP OR EIP OR "hard fork" OR "soft fork") when:7d',
+  '(cryptography research OR cryptographers OR "new cryptography") when:7d',
+  '("AI agent" OR "AI agents") (crypto OR blockchain OR wallet OR stablecoin) when:7d',
+];
+// where builders and researchers post first (all of it counts as tech; Hacker News only on-topic)
+const TECH_FEEDS = [
+  ['https://delvingbitcoin.org/latest.rss', 'Delving Bitcoin (Bitcoin izstrādātāji)'],
+  ['https://ethresear.ch/latest.rss', 'Ethereum Research'],
+  ['https://eprint.iacr.org/rss/rss.xml', 'IACR ePrint (kriptogrāfijas pētījumi)'],
+  ['https://forum.zcashcommunity.com/latest.rss', 'Zcash forums'],
+  ['https://hackaday.com/blog/feed/', 'Hackaday'],
+  ['https://hnrss.org/frontpage', 'Hacker News', /\b(bitcoin|crypto\w*|blockchain|ethereum|quantum|cryptograph\w*|zero-knowledge|privacy|encrypt\w*|mesh|LoRa|Meshtastic|decentrali\w+|peer-to-peer|p2p|satoshi)\b/i],
+];
 const WORLD = new Set(['Likumi / regulējums', 'Procentu likmes / inflācija', 'Karš / konflikts', 'Nafta / enerģija', 'Pandēmija / katastrofa', 'Tarifi / sankcijas']);
 const MUST_KNOW = new Set(['Karš / konflikts', 'Pandēmija / katastrofa', 'Likumi / regulējums', 'Procentu likmes / inflācija', 'Tarifi / sankcijas', 'Vadības maiņa', 'Uzlauzums / zādzība', 'Bankrots', 'Tiesa / regulators', 'Pārņemšana / apvienošana', 'Izņemšana no biržas', 'Atlaišanas']);
 const SYM_STOP = new Set(['ONE', 'SUN', 'ARE', 'FOR', 'THE', 'NEW', 'NOW', 'ALL', 'TOP', 'CAN', 'WAS', 'HAS', 'BIG', 'KEY', 'MAY', 'GAS', 'AND', 'NOT', 'OUT', 'WIN', 'USD', 'CEO', 'ETF', 'SEC', 'AI', 'IT', 'ON', 'IN', 'AT', 'BY', 'OR', 'GO', 'UP', 'TON', 'FUN', 'POL', 'FET', 'S', 'GT', 'LEO', 'APE', 'JUP', 'OM', 'HT', 'MOVE', 'BEAM', 'GRT', 'IP', 'MA', 'V', 'T', 'C', 'F', 'GE', 'MS', 'GS', 'PM', 'BA', 'BX', 'COST', 'NOW', 'LOW', 'HD', 'ARM', 'CAT', 'DE', 'ET', 'KO', 'UNP', 'PG', 'MO', 'SO', 'RY', 'TD', 'SHOP', 'UBER', 'NU', 'SPOT', 'APP', 'ANET']);
@@ -143,6 +164,8 @@ async function loadNews(force) {
         '(tariffs OR sanctions OR "trade war" OR "export controls") markets when:2d',
         '(stock market OR Wall Street) new law OR regulation when:3d',
       ].map((q) => async () => raw.push(...(await newsGoogle(q, 'world')))),
+      ...TECH_FEEDS.map(([url, name, only]) => async () => raw.push(...parseRss(await getText(url), name).filter((x) => !only || only.test(x.title)).slice(0, 30).map((x) => ({ ...x, kind: 'tech' })))),
+      ...TECH_Q.map((q) => async () => raw.push(...(await newsGoogle(q, 'tech')))),
     ];
     // every stock in the top 100 + every pinned coin
     for (const s of state.stocks.slice(0, 100)) jobs.push(async () => raw.push(...(await newsYahoo(s.symbol, 'stock', s.id))));
@@ -165,12 +188,14 @@ async function loadNews(force) {
       if (x.forId) ids.add(x.forId);
       for (const tk of x.tickers || []) { const s = state.stocks.find((q) => q.symbol === tk); if (s) ids.add(s.id); }
       const prev = old.get(key);
-      if (prev) { prev.ids = [...new Set([...(prev.ids || []), ...ids])]; if (!prev.img && x.img) prev.img = x.img; continue; }
+      if (prev) { prev.ids = [...new Set([...(prev.ids || []), ...ids])]; if (!prev.img && x.img) prev.img = x.img; if (x.kind === 'tech') prev.tech = true; continue; }
       const { cats, imp } = classify(x.title);
       const kinds = new Set([...ids].map((id) => (id.startsWith('stk-') ? 'stock' : 'crypto')));
-      old.set(key, { id: key, title: x.title, link: x.link, src: x.src, t: Math.min(x.t, Date.now()), img: x.img || '', ids: [...ids], cats, imp, kind: kinds.size === 1 ? [...kinds][0] : x.kind });
+      old.set(key, { id: key, title: x.title, link: x.link, src: x.src, t: Math.min(x.t, Date.now()), img: x.img || '', ids: [...ids], cats, imp, tech: x.kind === 'tech' || TECH_RE.test(x.title), kind: kinds.size === 1 ? [...kinds][0] : x.kind });
     }
-    const items = [...old.values()].filter((x) => x.t > cutoff).sort((a, b) => b.t - a.t).slice(0, 900);
+    const fresh = [...old.values()].filter((x) => x.t > cutoff).sort((a, b) => b.t - a.t);
+    const techItems = fresh.filter((x) => x.tech).slice(0, 300);
+    const items = [...new Set([...fresh.filter((x) => !x.tech).slice(0, 800), ...techItems])].sort((a, b) => b.t - a.t);
     state.news = { items, at: Date.now() };
     LS.set('kp_news_v1', state.news);
     renderNews();
@@ -184,13 +209,14 @@ async function loadNews(force) {
 }
 
 /* ---------------- view ---------------- */
-const NEWS_TABS = [['imp', '⚠ Svarīgās'], ['pins', '★ Manas'], ['world', '🌍 Pasaule un likumi'], ['all', 'Visas'], ['crypto', 'Kripto'], ['stock', 'Akcijas'], ['research', '📊 Pētījums']];
+const NEWS_TABS = [['imp', '⚠ Svarīgās'], ['pins', '★ Manas'], ['world', '🌍 Pasaule un likumi'], ['tech', '🔬 Tehnoloģijas'], ['all', 'Visas'], ['crypto', 'Kripto'], ['stock', 'Akcijas'], ['research', '📊 Pētījums']];
 function newsFiltered() {
   const q = state.newsQuery.trim().toLowerCase();
   return state.news.items.filter((x) => {
     if (state.newsTab === 'imp' && !x.imp) return false;
     if (state.newsTab === 'world' && !(x.kind === 'world' || (x.cats || []).some((c) => WORLD.has(c)))) return false;
     if (state.newsTab === 'pins' && !(x.ids || []).some((id) => state.pins.has(id))) return false;
+    if (state.newsTab === 'tech' && !x.tech) return false;
     if ((state.newsTab === 'crypto' || state.newsTab === 'stock') && x.kind !== state.newsTab) return false;
     if (q) {
       const names = (x.ids || []).map((id) => { const a = findItem(id); return a ? a.name + ' ' + a.symbol : ''; }).join(' ');
@@ -227,7 +253,8 @@ function renderNews() {
     if (x.imp) counts.imp++;
     if (x.kind === 'world' || (x.cats || []).some((c) => WORLD.has(c))) counts.world++;
     if ((x.ids || []).some((id) => state.pins.has(id))) counts.pins++;
-    if (counts[x.kind] != null) counts[x.kind]++;
+    if (x.tech) counts.tech++;
+    if (counts[x.kind] != null && x.kind !== 'tech') counts[x.kind]++;
   }
   let html = '', lastDay = '';
   for (const x of list.slice(0, 400)) {
@@ -264,7 +291,7 @@ function renderNews() {
         <div class="n-tabs">${NEWS_TABS.map(([k, l]) => `<button data-ntab="${k}" class="${state.newsTab === k ? 'active' : ''}">${l}${k === 'research' ? '' : ` <small>${counts[k]}</small>`}</button>`).join('')}</div>
         <input id="newsSearch"${state.newsTab === 'research' ? ' class="hidden"' : ''} type="search" placeholder="Meklēt ziņās (piem. Nvidia, BTC)…" value="${esc(state.newsQuery)}">
       </div>
-      <div class="n-info muted${state.newsTab === 'research' ? ' hidden' : ''}">${state.news.at ? 'Atjaunots ' + fmtTime(state.news.at) + '. ' : ''}Ziņas no CoinDesk, Cointelegraph, Decrypt, Yahoo Finance un Google News par pēdējām 14 dienām. „Svarīgās” ir kari, katastrofas un pandēmijas, likumi, procentu likmes, tarifi, vadības maiņa, uzlauzumi, bankroti, tiesas, pārņemšanas un atlaišanas.</div>
+      <div class="n-info muted${state.newsTab === 'research' ? ' hidden' : ''}">${state.news.at ? 'Atjaunots ' + fmtTime(state.news.at) + '. ' : ''}Ziņas no CoinDesk, Cointelegraph, Decrypt, Yahoo Finance un Google News par pēdējām 14 dienām. „Svarīgās” ir kari, katastrofas un pandēmijas, likumi, procentu likmes, tarifi, vadības maiņa, uzlauzumi, bankroti, tiesas, pārņemšanas un atlaišanas.${state.newsTab === 'tech' ? ' „Tehnoloģijas” ir kvantu datori un kvantu droša kriptogrāfija, zero-knowledge, privātums, Bitcoin/Ethereum jauninājumi un AI aģenti — idejas, kas mainīs kripto.' : ''}</div>
       <div class="n-list">${html}</div>
     </div>`;
   el.scrollTop = keep;

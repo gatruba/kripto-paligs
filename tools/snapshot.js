@@ -24,7 +24,7 @@ const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
 (async () => {
   const puppeteer = require('puppeteer-core');
-  const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: true, args: ['--no-sandbox'] });
+  const browser = await puppeteer.launch({ executablePath: process.env.CHROME || (process.platform === 'win32' ? 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe' : '/usr/bin/google-chrome'), headless: true, args: ['--no-sandbox', '--user-data-dir=' + path.join(WORK, 'browser')] });
   const page = await browser.newPage();
   page.on('pageerror', (e) => log('page error', e.message));
   await page.goto('http://localhost:5199/', { waitUntil: 'load' });
@@ -53,8 +53,8 @@ const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
     await Promise.all([w(), w(), w(), w()]);
   });
   // let crypto volumes keep loading for a while (they continue next hour)
-  const left = 25 * 60000 - (Date.now() - started);
-  if (left > 0) { log('volumes for', Math.round(left / 60000), 'min'); await sleep(Math.min(left, 10 * 60000)); }
+  const left = (+process.env.KP_VOLMIN || 3) * 60000 - (Date.now() - started);
+  if (left > 0) { log('volumes for', Math.round(left / 60000), 'min'); await sleep(left); }
   await sleep(6000); // saved data is written with a small delay
   await browser.close();
   const data = JSON.parse(fs.readFileSync(path.join(DIR, 'data.json'), 'utf8'));
