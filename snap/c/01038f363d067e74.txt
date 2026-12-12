@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+		>
+
+<channel>
+	<title>Blog &#8211; Hackaday</title>
+	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
+	<link>https://hackaday.com</link>
+	<description>Fresh hacks every day</description>
+	<lastBuildDate>Sat, 12 Dec 2026 14:37:38 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+<site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>A Dreamy Underwater World, in a 97 kB HTML File</title>
+		<link>https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/</link>
+					<comments>https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/#comments</comments>
+		
+		<dc:creator><![CDATA[Donald Papp]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Software Hacks]]></category>
+		<category><![CDATA[demo]]></category>
+		<category><![CDATA[webgpu]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1434146</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg 1600w, https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1434154" data-permalink="https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/sponge-garden/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg" data-orig-size="1600,900" data-comments-opened="1" data-image-title="sponge-garden" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?w=800" /></div>[Noniv]&#8217;s Abyssal Garden is a fascinating demonstration of what is possible to pull off in a single, relatively small HTML file that doesn&#8217;t need any sort of installation and runs <a href="https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg 1600w, https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?resize=1536,864 1536w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1434154" data-permalink="https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/sponge-garden/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg" data-orig-size="1600,900" data-comments-opened="1" data-image-title="sponge-garden" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?w=800" /></div><p>[Noniv]&#8217;s <a href="https://github.com/Noniv/abyssal-garden/tree/main" target="_blank">Abyssal Garden</a> is a fascinating demonstration of what is possible to pull off in a single, relatively small HTML file that doesn&#8217;t need any sort of installation and runs completely offline. It&#8217;s a little browser-based underwater world one can swim though, and every bit of it from visuals to audio is generated directly in code via WebGPU.</p>
+<p><a href="https://hackaday.com/wp-content/uploads/2026/12/shipwreck-thumb.png" target="_blank"><img decoding="async" data-attachment-id="1434155" data-permalink="https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/shipwreck-thumb/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/shipwreck-thumb.png" data-orig-size="900,900" data-comments-opened="1" data-image-title="shipwreck-thumb" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/shipwreck-thumb.png?w=625" class="size-medium wp-image-1434155 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/shipwreck-thumb.png?w=400" alt="" width="400" height="400" srcset="https://hackaday.com/wp-content/uploads/2026/12/shipwreck-thumb.png 900w, https://hackaday.com/wp-content/uploads/2026/12/shipwreck-thumb.png?resize=250,250 250w, https://hackaday.com/wp-content/uploads/2026/12/shipwreck-thumb.png?resize=400,400 400w, https://hackaday.com/wp-content/uploads/2026/12/shipwreck-thumb.png?resize=625,625 625w" sizes="(max-width: 400px) 100vw, 400px" /></a><a href="https://hackaday.com/2022/03/09/webgpu-better-than-webgl/">WebGPU</a> is a cross-platform method of giving browser-based applications access to a local machine&#8217;s graphics processing unit (GPU). It&#8217;s the key to Abyssal Garden&#8217;s single 97.2 kB <code>index.html</code>file containing the entirety of the experience, by way of code that generates everything on the fly. There are no 3D models, no audio tracks or other assets, and it uses no engine or framework.</p>
+<p>The <code>index.html</code>isn&#8217;t really human-readable and wasn&#8217;t crafted by hand. The demo is the product of an AI coding agent, and [Noniv] provides the (relatively simple) prompt he used to create it as well as tips on how to customize things should one feel like making it more their own. After making any desired alterations, one generates a new <code>index.html</code> that incorporates the changes.</p>
+<p>See it for yourself <a href="https://noniv.github.io/abyssal-garden/" target="_blank">here</a>. As far as experiments go, it&#8217;s a very pretty one as well as a highly visual demonstration of what can technically be done in a relatively tiny HTML file that runs completely offline, so long as one can leverage WebGPU.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/feed/</wfw:commentRss>
+			<slash:comments>11</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1434146</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg" medium="image">
+			<media:title type="html">sponge-garden</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/shipwreck-thumb.png?w=400" medium="image" />
+	</item>
+		<item>
+		<title>Scanning Film Negatives Starts With Tight Color Control</title>
+		<link>https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/</link>
+					<comments>https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/#comments</comments>
+		
+		<dc:creator><![CDATA[Donald Papp]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 09:00:21 +0000</pubDate>
+				<category><![CDATA[digital cameras hacks]]></category>
+		<category><![CDATA[LED Hacks]]></category>
+		<category><![CDATA[film scanning]]></category>
+		<category><![CDATA[negative scanning]]></category>
+		<category><![CDATA[spectral sensor]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1434120</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png 3789w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?resize=1536,864 1536w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?resize=2048,1152 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1434136" data-permalink="https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/spectrilux-5-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png" data-orig-size="3789,2131" data-comments-opened="1" data-image-title="Spectrilux (5)-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?w=800" /></div>In theory, digitizing film negatives is simple: just snap a high-resolution digital picture. In practice it&#8217;s a lot more complex, as evidenced by the high cost of commercial film scanners. <a href="https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png 3789w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?resize=800,450 800w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?resize=1536,864 1536w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?resize=2048,1152 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1434136" data-permalink="https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/spectrilux-5-banner/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png" data-orig-size="3789,2131" data-comments-opened="1" data-image-title="Spectrilux (5)-banner" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?w=800" /></div><p>In theory, digitizing film negatives is simple: just snap a high-resolution digital picture. In practice it&#8217;s a lot more complex, as evidenced by the high cost of commercial film scanners. [Szymon]&#8217;s <a href="https://github.com/BOBSONIC-LAB/Spectrilux" target="_blank">Spectrilux</a> project aims to provide an open-source alternative that addresses all the challenges of scanning color film negatives, most of which are light-related.</p>
+<figure id="attachment_1434137" aria-describedby="caption-attachment-1434137" style="width: 400px" class="wp-caption alignright"><a href="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1434137" data-permalink="https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/spectrilux-4/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg" data-orig-size="3907,2930" data-comments-opened="1" data-image-meta="{&quot;created_timestamp&quot;:&quot;1796209134&quot;}" data-image-title="Spectrilux (4)" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg?w=800" class="wp-image-1434137 size-medium" src="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg?w=400" alt="" width="400" height="300" srcset="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg 3907w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg?resize=250,187 250w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg?resize=400,300 400w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg?resize=800,600 800w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg?resize=1536,1152 1536w, https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg?resize=2048,1536 2048w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a><figcaption id="caption-attachment-1434137" class="wp-caption-text">A <a href="https://bobsonic-lab.github.io/Spectrilux/simulator/" target="_blank">web-based simulator for the UI</a> is available, so click around and get a feel for the features the system offers.</figcaption></figure>
+<p>One good example of such a challenge is the fact that negatives are slightly orange. When illuminated with plain white LEDs (a light source whose spectrum one has no real control over), you end up with a thrown-off color balance that also adds noise in the process. This is limitation that a <a href="https://hackaday.com/2025/03/28/scanning-film-the-way-it-was-meant-to-be/">software white balance can&#8217;t fully fix</a>.</p>
+<p>To ensure a solid light and color foundation, [Szymon] designed a two-part, closed-loop system that tightly controls emitted light. One part is a flicker-free RGBW LED light panel big enough to accommodate various sizes of film negatives, and it works together in a closed loop with a spectral sensor on a separate board. By measuring light right at the film plane and communicating directly with the emitters, one can not only compensate for the orange base color of a negative without starving other color channels, but can do so with confidence that results are the same, every time.</p>
+<p>The project&#8217;s next steps are automating negative advancement, camera shutter control, and putting the whole thing into an enclosure that keeps ambient light out. Spectrilux is under active development, and the GitHub repository contains all the design information.</p>
+<p>One can <a href="https://hackaday.com/2020/06/19/scanning-analog-film-for-the-last-time/">just take a high-resolution picture of negatives</a>, but even without being fussy about light and color doing it by hand gets old fast. [Szymon] hopes to create an open and automated system that allows photographers to scan color negatives as accurately as possible without having to fiddle with software.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1434120</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png" medium="image">
+			<media:title type="html">Spectrilux (5)-banner</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg?w=400" medium="image" />
+	</item>
+		<item>
+		<title>Baofeng DM-32 Radio Hacked Over-the-Air</title>
+		<link>https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/</link>
+					<comments>https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/#comments</comments>
+		
+		<dc:creator><![CDATA[Elliot Williams]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 06:00:08 +0000</pubDate>
+				<category><![CDATA[classic hacks]]></category>
+		<category><![CDATA[Radio Hacks]]></category>
+		<category><![CDATA[baofeng]]></category>
+		<category><![CDATA[buffer overflow]]></category>
+		<category><![CDATA[dmr]]></category>
+		<category><![CDATA[hack]]></category>
+		<category><![CDATA[radio]]></category>
+		<category><![CDATA[security]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1434056</guid>
+
+					<description><![CDATA[<div><img width="800" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png 960w, https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png?resize=250,167 250w, https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png?resize=400,267 400w, https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png?resize=800,533 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1434061" data-permalink="https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/baofeng_hack_featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png" data-orig-size="960,640" data-comments-opened="1" data-image-title="baofeng_hack_featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png?w=800" /></div>Your Baofeng DM-32 radio is just sitting there listening, when all of a sudden its LEDs start blinking, the screen displays &#8220;PWND&#8221; and it keys up the transmitter and leaves <a href="https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png 960w, https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png?resize=250,167 250w, https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png?resize=400,267 400w, https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png?resize=800,533 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1434061" data-permalink="https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/baofeng_hack_featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png" data-orig-size="960,640" data-comments-opened="1" data-image-title="baofeng_hack_featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png?w=800" /></div><p>Your Baofeng DM-32 radio is just sitting there listening, when all of a sudden its LEDs start blinking, the screen displays &#8220;PWND&#8221; and it keys up the transmitter and leaves it running. Is it possessed by the devil? Nope. <a href="https://github.com/MAVProxyUser/BaoFengMemoryCorruption" target="_blank">It&#8217;s a buffer overflow exploit being sent over the Digital Mobile Radio (DMR) mode</a>.</p>
+<p>You don&#8217;t think of a handheld radio as being a computer, but of course it is. And you might not think of DMR or APRS digital-mode radio messages as being the equivalent of unsanitized user input, but that&#8217;s also exactly what they are. So when a maliciously formed packet gets interpreted by a subroutine on the DM-32 that doesn&#8217;t include proper bounds checking, <a href="https://en.wikipedia.org/wiki/Buffer_overflow" target="_blank">it&#8217;s like we are back in the 1990s</a>.</p>
+<p>The malicious glee with which [MAVProxyUser] torments the poor little DM-32 once they have found a way makes you wonder what the radio ever did to them, but you have to hand it to [MAV] for being thorough. Blinking LEDs, displaying graphics, transmitting, and even changing channels are all demoed.  In short, the radio is completely owned, just by playing it some sounds over the air. Wild!</p>
+<p>While it&#8217;s popular to <a href="https://hackaday.com/2013/02/28/hacking-a-ham-radio/">hack on Baofeng</a> (<a href="https://hackaday.com/2018/09/25/buy-a-baofeng-while-you-still-can-fcc-scowls-at-unauthorized-frequency-transmitters/">in both senses of the word</a>) because they&#8217;re so cheap, we wonder what happens if you put other handheld radios to a similar test. Our gut says that the authors of their digital mode decoding routines are going to be as surprised at intentionally malformed packets as we were. Hold on to your handy-talkies!</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/feed/</wfw:commentRss>
+			<slash:comments>12</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1434056</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png" medium="image">
+			<media:title type="html">baofeng_hack_featured</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>An App Store for a Phone that Doesn&#8217;t Exist</title>
+		<link>https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/</link>
+					<comments>https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/#comments</comments>
+		
+		<dc:creator><![CDATA[Jenny List]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 03:00:38 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[app store]]></category>
+		<category><![CDATA[GTA6]]></category>
+		<category><![CDATA[iFruit]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1434079</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1434085" data-permalink="https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/fruitbasket-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="fruitbasket-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg?w=800" /></div>For the past few weeks, it seems everyone has been talking about Grand Theft Auto 6, the latest installment of the long-running crime sim game. It&#8217;s set in a place <a href="https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1434085" data-permalink="https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/fruitbasket-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="fruitbasket-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg?w=800" /></div><p>For the past few weeks, it seems everyone has been talking about <em>Grand Theft Auto 6</em>, the latest installment of the long-running crime sim game. It&#8217;s set in a place that&#8217;s not quite Florida, and it seems the gameplay borrows heavily from <em>Red Dead Redemption</em>. Automotive crime sprees aside though, like previous games in the series the protagonists have cellphones. Now those iFruit phones have <a href="https://github.com/hadobedo/FruitBasket/tree/main" target="_blank">FruitBasket</a>. It&#8217;s an app store and SDK for a phone that doesn&#8217;t really exist, and you can run its apps on your in-game phone.</p>
+<p>Of course, it&#8217;s AI to the max, but the point here is not so much how it was written, but that it&#8217;s a thing in the first place. It&#8217;s not sanctioned by Rockstar, the developer, instead it needs a jailbroken PS5 version of the game. You can write your own apps, or it comes with a few of its own. We like the local music server client, in particular.</p>
+<p>There is something rather immersive about the in-game phone having a real-world third party app store, and we&#8217;re even surprised that the developers didn&#8217;t think of it themselves as another means to push microtransactions onto teenagers who must have the Next Big Thing.</p>
+<p>Meanwhile, the last time we saw a game in this series was <a href="https://hackaday.com/2024/12/30/fan-made-dreamcast-port-of-gta-3-steals-the-show/">GTA 3 on a Dreamcast</a>.</p>
+<p>Thanks [Renze] for the tip.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1434079</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg" medium="image">
+			<media:title type="html">fruitbasket-featured</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Mostly Reviving Ancient 22-Seg Bubble Displays</title>
+		<link>https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/</link>
+					<comments>https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/#comments</comments>
+		
+		<dc:creator><![CDATA[Elliot Williams]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 00:00:26 +0000</pubDate>
+				<category><![CDATA[Retrocomputing]]></category>
+		<category><![CDATA[bubble led]]></category>
+		<category><![CDATA[display]]></category>
+		<category><![CDATA[module]]></category>
+		<category><![CDATA[retro]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1434025</guid>
+
+					<description><![CDATA[<div><img width="800" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png 1200w, https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?resize=250,167 250w, https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?resize=400,267 400w, https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?resize=800,533 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1434036" data-permalink="https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/bubble_display_012_featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png" data-orig-size="1200,800" data-comments-opened="1" data-image-title="bubble_display_012_featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?w=800" /></div>We&#8217;re a little bit jealous of [Joshua Coleman]. He lives in Singapore and makes the occasional trip to an ancient electronics-parts kiosk in the basement of the Sim Lim Tower, <a href="https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png 1200w, https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?resize=250,167 250w, https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?resize=400,267 400w, https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?resize=800,533 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1434036" data-permalink="https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/bubble_display_012_featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png" data-orig-size="1200,800" data-comments-opened="1" data-image-title="bubble_display_012_featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?w=800" /></div><p>We&#8217;re a little bit jealous of [Joshua Coleman]. He lives in Singapore and makes the occasional trip to an ancient electronics-parts kiosk in the basement of the Sim Lim Tower, where he visits the &#8220;electronics elder&#8221; who has been running Neetron Electronic Co since 1978. Some of his current stock clearly dates back from that era.</p>
+<p><a href="https://hackaday.com/wp-content/uploads/2026/12/neetron-display-window.jpg" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1434040" data-permalink="https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/neetron-display-window/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/neetron-display-window.jpg" data-orig-size="1508,1000" data-comments-opened="1" data-image-title="neetron-display-window" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/neetron-display-window.jpg?w=800" class="size-medium wp-image-1434040 alignleft" src="https://hackaday.com/wp-content/uploads/2026/12/neetron-display-window.jpg?w=400" alt="" width="400" height="265" srcset="https://hackaday.com/wp-content/uploads/2026/12/neetron-display-window.jpg 1508w, https://hackaday.com/wp-content/uploads/2026/12/neetron-display-window.jpg?resize=250,166 250w, https://hackaday.com/wp-content/uploads/2026/12/neetron-display-window.jpg?resize=400,265 400w, https://hackaday.com/wp-content/uploads/2026/12/neetron-display-window.jpg?resize=800,531 800w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a><a href="https://colemanelectronics.com/2026/12/06/sixteen-characters-from-sim-lim-tower/" target="_blank">This blog entry is about picking up some 1980s-vintage Litronix DL-3422 &#8220;intelligent display&#8221; modules</a>, which are beautiful little 22-LED-per-character displays in red bubble style. Intelligent here means that you set two address bits, corresponding to which of the four character slots it is going to draw in, load up the character code in ASCII on seven other data lines, and then latch it in. The module takes care of remembering the characters and multiplexing them out.</p>
+<p>[Joshua] put four of these modules in a cyberpunk RFID card reader gizmo that also told the time and weather forecast, and we think the result looks great. Some of the characters in one of the modules would drop out after a while, but what do you expect from memory modules that are 40 years old?</p>
+<p>We love the old-dislpay aesthetic, and if you do as well, you should check out [Joshua]&#8217;s <a href="https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/">previous VFD clock build</a> or his <a href="https://hackaday.com/2026/05/12/this-pseudo-random-number-generator-does-it-with-neon/">neon random-number generator</a>. If Z80s are more your speed, have a look at <a href="https://hackaday.com/2022/03/25/designed-from-scratch-and-fully-handmade-the-modular-coleman-z80-computer/">his modular stripboard computer</a>. The retro is strong in this one!</p>
+<p>(The company that made these displays got bought by Siemens in the 1980s, as did Hackaday&#8217;s parent company a few years back. None of them had any influence on this article.)</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1434025</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png" medium="image">
+			<media:title type="html">bubble_display_012_featured</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/neetron-display-window.jpg?w=400" medium="image" />
+	</item>
+		<item>
+		<title>The MCA Card You Always Wanted</title>
+		<link>https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/</link>
+					<comments>https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/#comments</comments>
+		
+		<dc:creator><![CDATA[Jenny List]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 21:00:12 +0000</pubDate>
+				<category><![CDATA[Retrocomputing]]></category>
+		<category><![CDATA[mca]]></category>
+		<category><![CDATA[micro channel architecture]]></category>
+		<category><![CDATA[rp2350]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1434009</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1434028" data-permalink="https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/wondermca-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="wondermca-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg?w=800" /></div>The modern microcontroller is a miraculous component, an all-in-one computer system for relative pennies, whose power easily eclipses the desktop computers of decades ago. So much power in fact, that <a href="https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1434028" data-permalink="https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/wondermca-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="wondermca-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg?w=800" /></div><p>The modern microcontroller is a miraculous component, an all-in-one computer system for relative pennies, whose power easily eclipses the desktop computers of decades ago. So much power in fact, that it can emulate missing hardware on those old systems, as for example with the PicoMem universal ISA card that can emulate everything your PC needs.</p>
+<p>But not every PC had an ISA bus, and there&#8217;s no PicoMem for the MicroChannel Architecture (MCA) bus as found on IBM&#8217;s PS/2 series. Until now! [Vincent Besson] has produced the <a href="https://www.r3tr0.net/index.php/wondermca/" target="_blank">WonderMCA</a>. In essence, it&#8217;s very like the PicoMem, but for the MCA bus. Its brain is an RP2350, and the MCA glue logic is implemented on a beautifully period-accurate CPLD.</p>
+<p>What do you get on this does-everything card? looking at the list of devices emulated, one is left wondering whether there&#8217;s anything it <em>doesn&#8217;t</em> do. You get a Sound Blaster 16, Gravis Ultrasound, and Adlib sound card with Bluetooth or wired output, a joystick, joypad, mouse, and keyboard port over USB or Bluetooth, a network card, expanded memory, a real time clock, hard and floppy drive emulation, and CD-ROM emulation. There&#8217;s even a remote control for the card, with an OLED display. For a period MCA machine, this would have been far beyond fully loaded.</p>
+<p>We have to admit to never owning an MCA machine, and we&#8217;re guessing that they remain fewer than their ISA counterparts. Indeed it&#8217;s surprising that we can&#8217;t find another MCA project in the Hackaday archive. But the existence of this board will help to keep those that do remain more useful, and for longer. We like it.</p>
+<p><a href="https://hackaday.com/2026/05/31/modern-graphics-via-displaylink-for-your-isa-era-pc/">If you have a common ISA machine, PicoMem has you covered</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1434009</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg" medium="image">
+			<media:title type="html">wondermca-featured</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Hackaday Podcast Episode 398: Nipkow Drum Wristwatch, Snooping on Status LEDs, and Praise for Test Points</title>
+		<link>https://hackaday.com/2026/12/11/hackaday-podcast-episode-398-nipkow-drum-wristwatch-snooping-on-status-leds-and-praise-for-test-points/</link>
+					<comments>https://hackaday.com/2026/12/11/hackaday-podcast-episode-398-nipkow-drum-wristwatch-snooping-on-status-leds-and-praise-for-test-points/#comments</comments>
+		
+		<dc:creator><![CDATA[Tom Nardi]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 18:00:06 +0000</pubDate>
+				<category><![CDATA[Hackaday Columns]]></category>
+		<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Hackaday Podcast]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1433949&#038;preview=true&#038;preview_id=1433949</guid>
+
+					<description><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg 3000w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="202654" data-permalink="https://hackaday.com/2016/05/02/blue-ribbon-microphone/microphone/" data-orig-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Microphone" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" /></div>Join Hackaday Editors Elliot Williams and Tom Nardi as they discuss their favorite hacks and stories from the past week. This episode starts off with some breaking news from Mars, <a href="https://hackaday.com/2026/12/11/hackaday-podcast-episode-398-nipkow-drum-wristwatch-snooping-on-status-leds-and-praise-for-test-points/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="484" src="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg 3000w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=250,151 250w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=400,242 400w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=800,484 800w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=1536,929 1536w, https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?resize=2048,1239 2048w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="202654" data-permalink="https://hackaday.com/2016/05/02/blue-ribbon-microphone/microphone/" data-orig-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" data-orig-size="3000,1815" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="Microphone" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg?w=800" /></div><p>Join Hackaday Editors Elliot Williams and Tom Nardi as they discuss their favorite hacks and stories from the past week. This episode starts off with some breaking news from Mars, then goes into what&#8217;s perhaps the most impressive wristwatch we&#8217;ve ever seen, the economies of fake SD cards and how to figure out if you&#8217;ve been duped, and a (somewhat) non-invasive way of grafting your own electronics onto your smart gadgets by watching what their LEDs are doing.</p>
+<p>You&#8217;ll also hear about the community building advantages of using turn-key microcontroller display modules, the promise of microfilm as a secure archival format in the digital age, and more devices getting open source replacement firmware &#8212; even if some of them aren&#8217;t too happy about it. The episode wraps up with a reminder that test points are one of the great unsung heroes of custom PCB design, and a trip back to a brief period of gaming history when it seemed like the future of the medium involved pressing buttons while prerecorded videos played in the background.</p>
+<p>Check out the links if you want to follow along, and as always, tell us what you think about this episode in the comments!</p>
+<div style="max-width: 580px; margin: auto;"><iframe loading="lazy" title="Libsyn Player" style="border: none" src="//html5-player.libsyn.com/embed/episode/id/44077247/height/90/theme/custom/thumbnail/yes/direction/backward/render-playlist/no/custom-color/000000/" height="90" width="100%" scrolling="no"  allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe></div>
+<p><a href="https://traffic.libsyn.com/secure/hackaday/Hackaday_Podcast-Ep398_2.mp3" target="_blank">Direct download, DRM-free MP3</a>.</p>
+<div id="sidebar-mobile-1" class="widget_text widget_custom_html amr_widget"><span style="display: none">Where to Follow Hackaday Podcast</span><div class="textwidget custom-html-widget"><h3>Places to follow Hackaday podcasts:</h3>
+
+<ul>
+	<li><a href="https://itunes.apple.com/us/podcast/hackaday-podcast/id1447409683" target="_blank">iTunes</a></li>
+	<li><a href="https://open.spotify.com/show/3NRV0mhZa8xeRT0EyLPaIp" target="_blank">Spotify</a></li>
+	<li><a href="https://www.stitcher.com/podcast/hackaday-podcast" target="_blank">Stitcher</a></li>
+	<li><a href="http://hackaday.libsyn.com/rss" target="_blank">RSS</a></li>
+		<li><a href="https://www.youtube.com/playlist?list=PL_tws4AXg7avHK_ATXLG2sy-AtkgXmfB7" target="_blank">YouTube</a></li>
+	<li><a href="https://hackaday.libsyn.com/">Check
+		out our Libsyn landing page</a></li>
+</ul></div></div>
+<p><span id="more-1433949"></span></p>
+<h2 style="margin-bottom: 0.7rem;">Episode 398 Show Notes:</h2>
+<h4>News:</h4>
+<ul>
+<li><a href="https://hackaday.com/2026/12/08/the-mars-odyssey-orbiter-mission-ends-while-perseverance-returns-to-science/">The Mars Odyssey Orbiter Mission Ends While Perseverance Returns To Science</a></li>
+<li><a href="https://hackaday.com/2026/09/24/after-decades-nasa-may-finally-replace-mars-relays/">After Decades, NASA May Finally Replace Mars Relays</a></li>
+</ul>
+<h4>Mailbag:</h4>
+<ul>
+<li>[Kevin Opalka] drove from Alaska to Texas listening to the Hackaday Podcast: <a href="https://www.kl1v.net/2026/09/alcan-road-trip-master-post.html" target="_blank">check out his trip blog</a>.</li>
+</ul>
+<h4>Interesting Hacks of the Week:</h4>
+<ul>
+<li><a href="https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/">Our Favorite Atompunk Nipkow Drum Wristwatch</a></li>
+<li><a href="https://hackaday.com/2026/12/04/examining-counterfeit-micro-sd-cards-in-linux/">Examining Counterfeit Micro SD Cards In Linux</a></li>
+<li><a href="https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb/">Matrix LiDAR Sensor And 6 DoF IMU, On A Single PCB</a></li>
+<li><a href="https://hackaday.com/2026/12/08/snooping-led-states-to-keep-a-wayward-robot-on-task/">Snooping LED States To Keep A Wayward Robot On Task</a></li>
+</ul>
+<ul>
+<li><a href="https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/">SDR Software Running On A Microcontroller</a>
+<ul>
+<li><a href="https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters/">Tabletop Arcade Flips For Vertical Shooters</a></li>
+</ul>
+</li>
+<li><a href="https://hackaday.com/2026/12/09/kodak-revives-microfilm-for-long-term-records-preservation/">Kodak Revives Microfilm For Long-Term Records Preservation</a></li>
+</ul>
+<h4>Quick Hacks:</h4>
+<ul>
+<li>Elliot&#8217;s Picks:
+<ul>
+<li><a href="https://hackaday.com/2026/12/07/behold-the-all-seeing-sao/">Behold The All-Seeing SAO</a></li>
+<li><a href="https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/">Inside A Trojan Power Strip</a></li>
+<li><a href="https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/">Building A Self-Contained Paperclip-Weight Flying Robot</a></li>
+</ul>
+</li>
+<li>Tom&#8217;s Picks:
+<ul>
+<li><a href="https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/">Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch</a></li>
+<li><a href="https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/">Open Firmware For Miniware Soldering Gear</a></li>
+<li><a href="https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/">Careful Cuts Hack The SwitchBot Dashboard</a></li>
+</ul>
+</li>
+</ul>
+<h4>Can&#8217;t-Miss Articles:</h4>
+<ul>
+<li><a href="https://hackaday.com/2026/12/05/dont-forget-the-test-points/">Don’t Forget The Test Points</a></li>
+<li><a href="https://hackaday.com/2026/12/09/the-holographic-video-game-that-wasnt/">The Holographic Video Game That Wasn’t</a></li>
+</ul>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/11/hackaday-podcast-episode-398-nipkow-drum-wristwatch-snooping-on-status-leds-and-praise-for-test-points/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1433949</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg" medium="image">
+			<media:title type="html">Microphone</media:title>
+		</media:content>
+	</item>
+	</channel>
+</rss>

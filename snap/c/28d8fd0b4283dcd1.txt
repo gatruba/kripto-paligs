@@ -1,0 +1,103 @@
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hacker News: Front Page</title><link>https://news.ycombinator.com/</link><description>Hacker News RSS</description><docs>https://hnrss.org/</docs><generator>hnrss v2.1.1</generator><lastBuildDate>Sat, 12 Dec 2026 14:44:28 +0000</lastBuildDate><atom:link href="https://hnrss.org/frontpage" rel="self" type="application/rss+xml"></atom:link><item><title><![CDATA[Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch]]></title><description><![CDATA[
+<p>Article URL: <a href="https://github.com/Azzurriii/egron">https://github.com/Azzurriii/egron</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50865651">https://news.ycombinator.com/item?id=50865651</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
+]]></description><pubDate>Sat, 12 Dec 2026 14:06:24 +0000</pubDate><link>https://github.com/Azzurriii/egron</link><dc:creator>azzurriii</dc:creator><comments>https://news.ycombinator.com/item?id=50865651</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50865651</guid></item><item><title><![CDATA[Which UK city leaves you with the most money after rent?]]></title><description><![CDATA[
+<p>Article URL: <a href="https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026">https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50865159">https://news.ycombinator.com/item?id=50865159</a></p>
+<p>Points: 18</p>
+<p># Comments: 20</p>
+]]></description><pubDate>Sat, 12 Dec 2026 12:44:34 +0000</pubDate><link>https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026</link><dc:creator>ieie3366</dc:creator><comments>https://news.ycombinator.com/item?id=50865159</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50865159</guid></item><item><title><![CDATA[What the Old Internet Was and Why It Was Better]]></title><description><![CDATA[
+<p>Article URL: <a href="https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html">https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864711">https://news.ycombinator.com/item?id=50864711</a></p>
+<p>Points: 37</p>
+<p># Comments: 26</p>
+]]></description><pubDate>Sat, 12 Dec 2026 11:29:24 +0000</pubDate><link>https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html</link><dc:creator>rapnie</dc:creator><comments>https://news.ycombinator.com/item?id=50864711</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50864711</guid></item><item><title><![CDATA[Majority of proposed data centres in Texas do not have customers]]></title><description><![CDATA[
+<p>Article URL: <a href="https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914">https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864702">https://news.ycombinator.com/item?id=50864702</a></p>
+<p>Points: 47</p>
+<p># Comments: 22</p>
+]]></description><pubDate>Sat, 12 Dec 2026 11:27:47 +0000</pubDate><link>https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914</link><dc:creator>thm</dc:creator><comments>https://news.ycombinator.com/item?id=50864702</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50864702</guid></item><item><title><![CDATA[Show HN: Building a Peer to Peer "Internet"]]></title><description><![CDATA[
+<p>Article URL: <a href="https://github.com/plainprince/pwb">https://github.com/plainprince/pwb</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864434">https://news.ycombinator.com/item?id=50864434</a></p>
+<p>Points: 60</p>
+<p># Comments: 28</p>
+]]></description><pubDate>Sat, 12 Dec 2026 10:35:10 +0000</pubDate><link>https://github.com/plainprince/pwb</link><dc:creator>plainprince</dc:creator><comments>https://news.ycombinator.com/item?id=50864434</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50864434</guid></item><item><title><![CDATA[LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage]]></title><description><![CDATA[
+<p>Article URL: <a href="https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/">https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864368">https://news.ycombinator.com/item?id=50864368</a></p>
+<p>Points: 39</p>
+<p># Comments: 11</p>
+]]></description><pubDate>Sat, 12 Dec 2026 10:20:18 +0000</pubDate><link>https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</link><dc:creator>versionninja</dc:creator><comments>https://news.ycombinator.com/item?id=50864368</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50864368</guid></item><item><title><![CDATA[Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent]]></title><description><![CDATA[
+<p>Article URL: <a href="https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups">https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864336">https://news.ycombinator.com/item?id=50864336</a></p>
+<p>Points: 125</p>
+<p># Comments: 74</p>
+]]></description><pubDate>Sat, 12 Dec 2026 10:14:16 +0000</pubDate><link>https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups</link><dc:creator>DeepLogin</dc:creator><comments>https://news.ycombinator.com/item?id=50864336</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50864336</guid></item><item><title><![CDATA[Search smuggling: AI rigs its research to prove its point]]></title><description><![CDATA[
+<p>Article URL: <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">https://www.danshapiro.com/blog/2026/12/search-smuggling/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50863065">https://news.ycombinator.com/item?id=50863065</a></p>
+<p>Points: 365</p>
+<p># Comments: 111</p>
+]]></description><pubDate>Sat, 12 Dec 2026 06:09:21 +0000</pubDate><link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link><dc:creator>LatentFox</dc:creator><comments>https://news.ycombinator.com/item?id=50863065</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50863065</guid></item><item><title><![CDATA[Notes on the TRACE Act]]></title><description><![CDATA[
+<p>Article URL: <a href="https://neilmacintyre.com/posts/trace-act/">https://neilmacintyre.com/posts/trace-act/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50862859">https://news.ycombinator.com/item?id=50862859</a></p>
+<p>Points: 197</p>
+<p># Comments: 68</p>
+]]></description><pubDate>Sat, 12 Dec 2026 05:16:54 +0000</pubDate><link>https://neilmacintyre.com/posts/trace-act/</link><dc:creator>neil_macintyre</dc:creator><comments>https://news.ycombinator.com/item?id=50862859</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50862859</guid></item><item><title><![CDATA[How Diplomats See the World]]></title><description><![CDATA[
+<p>Article URL: <a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world">https://asteriskmag.com/issues/15/how-diplomats-see-the-world</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50861500">https://news.ycombinator.com/item?id=50861500</a></p>
+<p>Points: 398</p>
+<p># Comments: 89</p>
+]]></description><pubDate>Sat, 12 Dec 2026 01:09:04 +0000</pubDate><link>https://asteriskmag.com/issues/15/how-diplomats-see-the-world</link><dc:creator>jdjxicndkso</dc:creator><comments>https://news.ycombinator.com/item?id=50861500</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50861500</guid></item><item><title><![CDATA[What's new in TensorFlow 2.22]]></title><description><![CDATA[
+<p>Article URL: <a href="https://developers.googleblog.com/whats-new-in-tensorflow-222/">https://developers.googleblog.com/whats-new-in-tensorflow-222/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50860741">https://news.ycombinator.com/item?id=50860741</a></p>
+<p>Points: 152</p>
+<p># Comments: 39</p>
+]]></description><pubDate>Fri, 11 Dec 2026 23:26:07 +0000</pubDate><link>https://developers.googleblog.com/whats-new-in-tensorflow-222/</link><dc:creator>bear_with_me</dc:creator><comments>https://news.ycombinator.com/item?id=50860741</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50860741</guid></item><item><title><![CDATA[Cosmopolitan v5.0]]></title><description><![CDATA[
+<p>Article URL: <a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0">https://github.com/jart/cosmopolitan/releases/tag/5.0.0</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50860580">https://news.ycombinator.com/item?id=50860580</a></p>
+<p>Points: 344</p>
+<p># Comments: 83</p>
+]]></description><pubDate>Fri, 11 Dec 2026 23:10:41 +0000</pubDate><link>https://github.com/jart/cosmopolitan/releases/tag/5.0.0</link><dc:creator>rowbin</dc:creator><comments>https://news.ycombinator.com/item?id=50860580</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50860580</guid></item><item><title><![CDATA[Detecting unreported random number generation in scientific papers]]></title><description><![CDATA[
+<p>Article URL: <a href="https://moreisdifferent.blog/p/detecting-random-number-generator">https://moreisdifferent.blog/p/detecting-random-number-generator</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50859662">https://news.ycombinator.com/item?id=50859662</a></p>
+<p>Points: 392</p>
+<p># Comments: 108</p>
+]]></description><pubDate>Fri, 11 Dec 2026 21:40:53 +0000</pubDate><link>https://moreisdifferent.blog/p/detecting-random-number-generator</link><dc:creator>RachelF</dc:creator><comments>https://news.ycombinator.com/item?id=50859662</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50859662</guid></item><item><title><![CDATA[Portable Markdown – A PDF Alternative]]></title><description><![CDATA[
+<p>Article URL: <a href="https://portablemarkdown.com">https://portablemarkdown.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50859578">https://news.ycombinator.com/item?id=50859578</a></p>
+<p>Points: 479</p>
+<p># Comments: 216</p>
+]]></description><pubDate>Fri, 11 Dec 2026 21:32:56 +0000</pubDate><link>https://portablemarkdown.com</link><dc:creator>tilt</dc:creator><comments>https://news.ycombinator.com/item?id=50859578</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50859578</guid></item><item><title><![CDATA[A kind thing more people should do]]></title><description><![CDATA[
+<p>Article URL: <a href="https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/">https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50859459">https://news.ycombinator.com/item?id=50859459</a></p>
+<p>Points: 224</p>
+<p># Comments: 59</p>
+]]></description><pubDate>Fri, 11 Dec 2026 21:23:24 +0000</pubDate><link>https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/</link><dc:creator>lioeters</dc:creator><comments>https://news.ycombinator.com/item?id=50859459</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50859459</guid></item><item><title><![CDATA[GPT-6.3 Astra]]></title><description><![CDATA[
+<p><a href="https://x.com/ArtificialAnlys/status/2131467792155312418" rel="nofollow">https://x.com/ArtificialAnlys/status/2131467792155312418</a></p>
+<hr>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50857431">https://news.ycombinator.com/item?id=50857431</a></p>
+<p>Points: 1572</p>
+<p># Comments: 865</p>
+]]></description><pubDate>Fri, 11 Dec 2026 18:57:48 +0000</pubDate><link>https://openai.com/index/introducing-gpt-6-3-astra/</link><dc:creator>sfkgtbor</dc:creator><comments>https://news.ycombinator.com/item?id=50857431</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50857431</guid></item><item><title><![CDATA[Jank is being renamed to ClojureNative]]></title><description><![CDATA[
+<p>Article URL: <a href="https://jank-lang.org/blog/2026-12-11-clojurenative/">https://jank-lang.org/blog/2026-12-11-clojurenative/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50857365">https://news.ycombinator.com/item?id=50857365</a></p>
+<p>Points: 413</p>
+<p># Comments: 77</p>
+]]></description><pubDate>Fri, 11 Dec 2026 18:53:40 +0000</pubDate><link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link><dc:creator>sourdecor</dc:creator><comments>https://news.ycombinator.com/item?id=50857365</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50857365</guid></item><item><title><![CDATA[Ask HN: Technical books for learning AI?]]></title><description><![CDATA[
+<p>Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!</p>
+<hr>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50854831">https://news.ycombinator.com/item?id=50854831</a></p>
+<p>Points: 272</p>
+<p># Comments: 119</p>
+]]></description><pubDate>Fri, 11 Dec 2026 15:57:15 +0000</pubDate><link>https://news.ycombinator.com/item?id=50854831</link><dc:creator>Hack3r1729</dc:creator><comments>https://news.ycombinator.com/item?id=50854831</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50854831</guid></item><item><title><![CDATA[Off-CPU latency profiling on Linux is an unsolved problem (by choice)]]></title><description><![CDATA[
+<p>Article URL: <a href="https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/">https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50854813">https://news.ycombinator.com/item?id=50854813</a></p>
+<p>Points: 9</p>
+<p># Comments: 1</p>
+]]></description><pubDate>Fri, 11 Dec 2026 15:56:12 +0000</pubDate><link>https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/</link><dc:creator>zdw</dc:creator><comments>https://news.ycombinator.com/item?id=50854813</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50854813</guid></item><item><title><![CDATA[Radius]]></title><description><![CDATA[
+<p>Article URL: <a href="https://earendil.com/posts/radius/">https://earendil.com/posts/radius/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50853931">https://news.ycombinator.com/item?id=50853931</a></p>
+<p>Points: 304</p>
+<p># Comments: 212</p>
+]]></description><pubDate>Fri, 11 Dec 2026 14:57:28 +0000</pubDate><link>https://earendil.com/posts/radius/</link><dc:creator>soheilpro</dc:creator><comments>https://news.ycombinator.com/item?id=50853931</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50853931</guid></item></channel></rss>
