@@ -1,0 +1,108 @@
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hacker News: Front Page</title><link>https://news.ycombinator.com/</link><description>Hacker News RSS</description><docs>https://hnrss.org/</docs><generator>hnrss v2.1.1</generator><lastBuildDate>Thu, 17 Dec 2026 21:48:28 +0000</lastBuildDate><atom:link href="https://hnrss.org/frontpage" rel="self" type="application/rss+xml"></atom:link><item><title><![CDATA[AI companies said the quiet part out loud]]></title><description><![CDATA[
+<p>Article URL: <a href="https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud">https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50943084">https://news.ycombinator.com/item?id=50943084</a></p>
+<p>Points: 18</p>
+<p># Comments: 1</p>
+]]></description><pubDate>Thu, 17 Dec 2026 21:33:07 +0000</pubDate><link>https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud</link><dc:creator>coryalthoff</dc:creator><comments>https://news.ycombinator.com/item?id=50943084</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50943084</guid></item><item><title><![CDATA[Sprites (YC W22) is hiring an AI harness engineer in San Francisco]]></title><description><![CDATA[
+<p>Article URL: <a href="https://www.workatastartup.com/jobs/131519">https://www.workatastartup.com/jobs/131519</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50942629">https://news.ycombinator.com/item?id=50942629</a></p>
+<p>Points: 0</p>
+<p># Comments: 0</p>
+]]></description><pubDate>Thu, 17 Dec 2026 21:00:10 +0000</pubDate><link>https://www.workatastartup.com/jobs/131519</link><dc:creator>siamakfrey</dc:creator><comments>https://news.ycombinator.com/item?id=50942629</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50942629</guid></item><item><title><![CDATA[9.6 CVE in RedHat's Keycloak actively being exploited]]></title><description><![CDATA[
+<p>Article URL: <a href="https://nvd.nist.gov/vuln/detail/cve-2026-127227">https://nvd.nist.gov/vuln/detail/cve-2026-127227</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50942394">https://news.ycombinator.com/item?id=50942394</a></p>
+<p>Points: 88</p>
+<p># Comments: 16</p>
+]]></description><pubDate>Thu, 17 Dec 2026 20:44:55 +0000</pubDate><link>https://nvd.nist.gov/vuln/detail/cve-2026-127227</link><dc:creator>mahmoudimus</dc:creator><comments>https://news.ycombinator.com/item?id=50942394</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50942394</guid></item><item><title><![CDATA[Magnolia, a free post-quantum CA operated in Europe]]></title><description><![CDATA[
+<p>Article URL: <a href="https://blog.magnolia-ca.eu/hello/">https://blog.magnolia-ca.eu/hello/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50942178">https://news.ycombinator.com/item?id=50942178</a></p>
+<p>Points: 22</p>
+<p># Comments: 3</p>
+]]></description><pubDate>Thu, 17 Dec 2026 20:30:57 +0000</pubDate><link>https://blog.magnolia-ca.eu/hello/</link><dc:creator>toomuchtodo</dc:creator><comments>https://news.ycombinator.com/item?id=50942178</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50942178</guid></item><item><title><![CDATA[Mojo v1.3.0]]></title><description><![CDATA[
+<p>Article URL: <a href="https://mojolang.org/releases/v1.3.0/">https://mojolang.org/releases/v1.3.0/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940786">https://news.ycombinator.com/item?id=50940786</a></p>
+<p>Points: 62</p>
+<p># Comments: 19</p>
+]]></description><pubDate>Thu, 17 Dec 2026 19:02:31 +0000</pubDate><link>https://mojolang.org/releases/v1.3.0/</link><dc:creator>melodyogonna</dc:creator><comments>https://news.ycombinator.com/item?id=50940786</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50940786</guid></item><item><title><![CDATA[Mistral 5 Nano and Flash]]></title><description><![CDATA[
+<p>Article URL: <a href="https://mistral.ai/news/mistral-5/">https://mistral.ai/news/mistral-5/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940325">https://news.ycombinator.com/item?id=50940325</a></p>
+<p>Points: 583</p>
+<p># Comments: 187</p>
+]]></description><pubDate>Thu, 17 Dec 2026 18:33:57 +0000</pubDate><link>https://mistral.ai/news/mistral-5/</link><dc:creator>terramex</dc:creator><comments>https://news.ycombinator.com/item?id=50940325</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50940325</guid></item><item><title><![CDATA[1Password autofill leaked name, email and partial card numbers]]></title><description><![CDATA[
+<p>Article URL: <a href="https://www.terra.security/blog/1leak-1password-autofill-leak">https://www.terra.security/blog/1leak-1password-autofill-leak</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50939439">https://news.ycombinator.com/item?id=50939439</a></p>
+<p>Points: 187</p>
+<p># Comments: 94</p>
+]]></description><pubDate>Thu, 17 Dec 2026 17:43:42 +0000</pubDate><link>https://www.terra.security/blog/1leak-1password-autofill-leak</link><dc:creator>mkmk</dc:creator><comments>https://news.ycombinator.com/item?id=50939439</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50939439</guid></item><item><title><![CDATA[Go 1.28 Release Candidate is released]]></title><description><![CDATA[
+<p>Article URL: <a href="https://go.dev/doc/go1.28">https://go.dev/doc/go1.28</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50938897">https://news.ycombinator.com/item?id=50938897</a></p>
+<p>Points: 127</p>
+<p># Comments: 56</p>
+]]></description><pubDate>Thu, 17 Dec 2026 17:08:18 +0000</pubDate><link>https://go.dev/doc/go1.28</link><dc:creator>typical182</dc:creator><comments>https://news.ycombinator.com/item?id=50938897</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50938897</guid></item><item><title><![CDATA[Claude Conjectures]]></title><description><![CDATA[
+<p>Article URL: <a href="https://www.anthropic.com/conjectures">https://www.anthropic.com/conjectures</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50938868">https://news.ycombinator.com/item?id=50938868</a></p>
+<p>Points: 379</p>
+<p># Comments: 213</p>
+]]></description><pubDate>Thu, 17 Dec 2026 17:05:34 +0000</pubDate><link>https://www.anthropic.com/conjectures</link><dc:creator>acossta</dc:creator><comments>https://news.ycombinator.com/item?id=50938868</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50938868</guid></item><item><title><![CDATA[WebKit Features for Safari 27.3]]></title><description><![CDATA[
+<p>Article URL: <a href="https://webkit.org/blog/18661/webkit-features-for-safari-27-3/">https://webkit.org/blog/18661/webkit-features-for-safari-27-3/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50938459">https://news.ycombinator.com/item?id=50938459</a></p>
+<p>Points: 75</p>
+<p># Comments: 51</p>
+]]></description><pubDate>Thu, 17 Dec 2026 16:40:27 +0000</pubDate><link>https://webkit.org/blog/18661/webkit-features-for-safari-27-3/</link><dc:creator>ksec</dc:creator><comments>https://news.ycombinator.com/item?id=50938459</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50938459</guid></item><item><title><![CDATA[USB Lidar]]></title><description><![CDATA[
+<p>Article URL: <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9">https://github.com/RemiFM/USB-LiDAR-VL53L9</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50937027">https://news.ycombinator.com/item?id=50937027</a></p>
+<p>Points: 154</p>
+<p># Comments: 46</p>
+]]></description><pubDate>Thu, 17 Dec 2026 15:17:25 +0000</pubDate><link>https://github.com/RemiFM/USB-LiDAR-VL53L9</link><dc:creator>kristianpaul</dc:creator><comments>https://news.ycombinator.com/item?id=50937027</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50937027</guid></item><item><title><![CDATA[Goodbye Electron: Native desktop and web on Rune]]></title><description><![CDATA[
+<p>Article URL: <a href="https://opencode.ai/changelog/v2.6.0">https://opencode.ai/changelog/v2.6.0</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50936753">https://news.ycombinator.com/item?id=50936753</a></p>
+<p>Points: 713</p>
+<p># Comments: 396</p>
+]]></description><pubDate>Thu, 17 Dec 2026 15:01:06 +0000</pubDate><link>https://opencode.ai/changelog/v2.6.0</link><dc:creator>wondersky</dc:creator><comments>https://news.ycombinator.com/item?id=50936753</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50936753</guid></item><item><title><![CDATA[Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM]]></title><description><![CDATA[
+<p>This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The general estimation is that you'd need about a million 1984 dollars, a dozen humans, and two years to get a highly compatible clone. Licensing BASIC from Microsoft (as VTech/Laser did) gave you a leg up on the effort. Fortunately Microsoft 6502 BASIC is MIT-licensed as of 2025, so this effort certainly benefits from it.<p>Anyway, this was about one week of work, with two properly siloed Claude instances (Implementor and Lab), using a couple resets. The (intentionally Clauddish) website allows you to trace the provenance of ROM bytes, and even explains how "convergence" (the same byte at the same position in both ROMs) emerges when you pin routines at addresses and specify timings as part of your lab measurements. The result is currently 99.7% compatible (measured by booting nearly 2000 disks in 10 minutes and comparing screenshots at a few intervals), exceeding other Apple II family members and clones by a few percentage points.<p>The Lab accepts JSON "tickets" (requests for lab measurements) from the Implementor (which is on a different machine and is not permitted to see a single byte of the "reference" ROM, only a curated list of public documentation) and replies with the measured behavior, including any timing information requested. The Implementor then writes any necessary code or fixes and runs through its build process which includes "packing" all the routines and entry points into the ROM space.<p>Because of this, you're free to publicly share your neat Apple IIe tweaked ROM (take our 'netboot' branch, for example), sell your clone on Aliexpress (kidding, but I'd buy one), or just enjoy the knowledge that emulating the IIe does not require piracy to get the ROM image. One of our goals is also to be a complete-enough specification for any LLM to generate a whole new compatible ROM in a reasonable amount of time, ideally a day or less.<p>Github issues and PRs are always welcome.</p>
+<hr>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50936289">https://news.ycombinator.com/item?id=50936289</a></p>
+<p>Points: 21</p>
+<p># Comments: 5</p>
+]]></description><pubDate>Thu, 17 Dec 2026 14:31:16 +0000</pubDate><link>https://openii.gs/</link><dc:creator>justanother</dc:creator><comments>https://news.ycombinator.com/item?id=50936289</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50936289</guid></item><item><title><![CDATA[Bill C-22's passage is a generational mistake]]></title><description><![CDATA[
+<p>See also <a href="https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/" rel="nofollow">https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s...</a><p>Related ongoing threads:<p><i>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</i> - <a href="https://news.ycombinator.com/item?id=50927980">https://news.ycombinator.com/item?id=50927980</a><p><i>Windscribe Is Leaving Canada</i> - <a href="https://news.ycombinator.com/item?id=50926931">https://news.ycombinator.com/item?id=50926931</a></p>
+<hr>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50936183">https://news.ycombinator.com/item?id=50936183</a></p>
+<p>Points: 1073</p>
+<p># Comments: 290</p>
+]]></description><pubDate>Thu, 17 Dec 2026 14:24:52 +0000</pubDate><link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link><dc:creator>laurex</dc:creator><comments>https://news.ycombinator.com/item?id=50936183</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50936183</guid></item><item><title><![CDATA[Ask HN: Google disabled my company's billing mail out of the blue]]></title><description><![CDATA[
+<p>Hey,<p>Long time lurker here.<p>I simply don't know where to ask for advice.
+My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.<p>I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail.<p>This account was subscribed to Gemini (google one or whatever they call it).<p>Words can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, etc.<p>Does anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X<p>Is google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts?<p>Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness</p>
+<hr>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50936177">https://news.ycombinator.com/item?id=50936177</a></p>
+<p>Points: 552</p>
+<p># Comments: 217</p>
+]]></description><pubDate>Thu, 17 Dec 2026 14:24:41 +0000</pubDate><link>https://news.ycombinator.com/item?id=50936177</link><dc:creator>natezwe</dc:creator><comments>https://news.ycombinator.com/item?id=50936177</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50936177</guid></item><item><title><![CDATA[CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection]]></title><description><![CDATA[
+<p>Article URL: <a href="https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp">https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50936130">https://news.ycombinator.com/item?id=50936130</a></p>
+<p>Points: 204</p>
+<p># Comments: 76</p>
+]]></description><pubDate>Thu, 17 Dec 2026 14:22:02 +0000</pubDate><link>https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp</link><dc:creator>petecooper</dc:creator><comments>https://news.ycombinator.com/item?id=50936130</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50936130</guid></item><item><title><![CDATA[BX3D Engine for NES]]></title><description><![CDATA[
+<p><a href="https://x.com/benjedwards/status/2133306912720486587" rel="nofollow">https://x.com/benjedwards/status/2133306912720486587</a></p>
+<hr>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50935913">https://news.ycombinator.com/item?id=50935913</a></p>
+<p>Points: 47</p>
+<p># Comments: 3</p>
+]]></description><pubDate>Thu, 17 Dec 2026 14:05:39 +0000</pubDate><link>https://www.bxfoundry.com/bx3d/</link><dc:creator>npongratz</dc:creator><comments>https://news.ycombinator.com/item?id=50935913</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50935913</guid></item><item><title><![CDATA[UK House of Lords to be replaced with elected Senate]]></title><description><![CDATA[
+<p>Article URL: <a href="https://www.bbc.co.uk/news/live/c6n4e8gd77yrt">https://www.bbc.co.uk/news/live/c6n4e8gd77yrt</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50934614">https://news.ycombinator.com/item?id=50934614</a></p>
+<p>Points: 143</p>
+<p># Comments: 124</p>
+]]></description><pubDate>Thu, 17 Dec 2026 12:12:01 +0000</pubDate><link>https://www.bbc.co.uk/news/live/c6n4e8gd77yrt</link><dc:creator>hcaz</dc:creator><comments>https://news.ycombinator.com/item?id=50934614</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50934614</guid></item><item><title><![CDATA[Sergey Brin's remaking of Google]]></title><description><![CDATA[
+<p><a href="https://archive.ph/2jPQK" rel="nofollow">https://archive.ph/2jPQK</a></p>
+<hr>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50933214">https://news.ycombinator.com/item?id=50933214</a></p>
+<p>Points: 90</p>
+<p># Comments: 41</p>
+]]></description><pubDate>Thu, 17 Dec 2026 09:30:01 +0000</pubDate><link>https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0</link><dc:creator>boramalper</dc:creator><comments>https://news.ycombinator.com/item?id=50933214</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50933214</guid></item><item><title><![CDATA[Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models]]></title><description><![CDATA[
+<p>My prompt "Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available."<p>it flagged due to "Frontier AI" and sent me to opus5</p>
+<hr>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50933107">https://news.ycombinator.com/item?id=50933107</a></p>
+<p>Points: 654</p>
+<p># Comments: 308</p>
+]]></description><pubDate>Thu, 17 Dec 2026 09:18:12 +0000</pubDate><link>https://news.ycombinator.com/item?id=50933107</link><dc:creator>busssard</dc:creator><comments>https://news.ycombinator.com/item?id=50933107</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=50933107</guid></item></channel></rss>

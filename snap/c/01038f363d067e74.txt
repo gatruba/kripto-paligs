@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+		>
+
+<channel>
+	<title>Blog &#8211; Hackaday</title>
+	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
+	<link>https://hackaday.com</link>
+	<description>Fresh hacks every day</description>
+	<lastBuildDate>Thu, 17 Dec 2026 21:22:56 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+<site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>ESP32 SDR Breaks Into LTE &#8212; Just Beware the FCC</title>
+		<link>https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/</link>
+					<comments>https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/#comments</comments>
+		
+		<dc:creator><![CDATA[Tyler August]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 21:00:32 +0000</pubDate>
+				<category><![CDATA[Radio Hacks]]></category>
+		<category><![CDATA[ESP32]]></category>
+		<category><![CDATA[lte modem]]></category>
+		<category><![CDATA[sdr]]></category>
+		<category><![CDATA[software-defined radio]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435634</guid>
+
+					<description><![CDATA[<div><img width="800" height="415" src="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg 900w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=250,130 250w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=400,208 400w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=800,415 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1435644" data-permalink="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/esp32-s3-lte-antenna/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg" data-orig-size="900,467" data-comments-opened="1" data-image-title="ESP32-S3-LTE-antenna" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?w=800" /></div>Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we&#8217;ve been watching with great interest the projects it enables. This <a href="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="415" src="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg 900w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=250,130 250w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=400,208 400w, https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?resize=800,415 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1435644" data-permalink="https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/esp32-s3-lte-antenna/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg" data-orig-size="900,467" data-comments-opened="1" data-image-title="ESP32-S3-LTE-antenna" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?w=800" /></div><p>Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we&#8217;ve been watching with great interest the projects it enables. This next one is as impressive as it is likely to get you in to trouble:<a href="https://github.com/jonathanmuller/NoModem" target="_blank"> a functional LTE cellular modem </a>based on the ESP32-S3 which creator [jonathan muller] is careful to only test in a shielded lab to avoid regulatory hurdles.</p>
+<p>In principle, it makes perfect sense; LTE is just another radio mode, and many of its bands are within the frequencies the ESP32&#8217;s radio is capable of modulating. In the<a href="https://www.reddit.com/r/esp32/comments/1yn1op0/next_episode_of_the_esp32_as_an_sdr_its_an_lte/" target="_blank"> accompanying reddit post</a>, [jonathan]&#8217;s tests, he claims the biggest pain is the precise millisecond timing required: when the standard says you need to reply in 4 ms, that means 4 ms, not 3.9 ms or 4.1 ms. Between the timing and the frequency lock, the onboard crystal isn&#8217;t steady enough so [jonathan] is syncing with the cell signal itself. Again, that signal is from test equipment, not a public cell tower, as the LTE bands are very carefully regulated. You might get away with <a href="https://hackaday.com/2018/04/03/filter-your-pi-and-be-a-responsible-pirate/">pirate radio</a> on some bands, but this one is surely not one.</p>
+<p>He&#8217;s also got a SoftSIM that does enable networking, via <a href="https://github.com/onomondo/onomondo-uicc" target="_blank">onomondo-uicc, </a>with DNS, UDP and TCP working in the lab&#8211; though not perfectly, as the uplink takes around two seconds per packet. If you want that LTE networking goodness without angering regulatory agencies, <a href="https://hackaday.com/2024/08/19/portable-router-build-finding-an-lte-modem/">there are options</a>. If you&#8217;re specifically interested in pairing a cellular modem with an ESP32, you might <a href="https://hackaday.com/2025/08/16/walter-is-a-tiny-cellular-modem-for-your-projects/">take a look at walter</a>. In case you missed it, yeah, <a href="https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/">the ESP32 is an SDR now.</a></p>
+<p>While this project is of only academic interest to the law-abiding, it <em>is</em> very interesting&#8211; we got tips from [Oliver], [scott], [Solar Enthusiast] and [jonathan] and possibly more before this publishes. Thanks to all of you who wrote in!</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435634</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg" medium="image">
+			<media:title type="html">ESP32-S3-LTE-antenna</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Useful USB Knob Built In Old Industrial Housing</title>
+		<link>https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/</link>
+					<comments>https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/#comments</comments>
+		
+		<dc:creator><![CDATA[Zoe Skyforest]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 18:00:53 +0000</pubDate>
+				<category><![CDATA[Peripherals Hacks]]></category>
+		<category><![CDATA[emergency stop]]></category>
+		<category><![CDATA[knob]]></category>
+		<category><![CDATA[usb knob]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435482</guid>
+
+					<description><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg 1536w, https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?resize=800,449 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1435511" data-permalink="https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/noodstop-wordt-music-controller-met-hidden-features-15-1536x1152/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg" data-orig-size="1536,863" data-comments-opened="1" data-image-title="Noodstop-wordt-Music-Controller-met-hidden-features-15-1536&amp;#215;1152" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?w=800" /></div>These days, our computers have mice and keyboards as interface devices, but they seldom have any knobs. [Bas op ten Berg] decided to build just such a device for his computer, using <a href="https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg 1536w, https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?resize=800,449 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435511" data-permalink="https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/noodstop-wordt-music-controller-met-hidden-features-15-1536x1152/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg" data-orig-size="1536,863" data-comments-opened="1" data-image-title="Noodstop-wordt-Music-Controller-met-hidden-features-15-1536&amp;#215;1152" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg?w=800" /></div><p>These days, our computers have mice and keyboards as interface devices, but they seldom have any knobs<em>. </em>[Bas op ten Berg] decided to build just such a device for his computer, <a href="https://botberg.eu/electronica/van-noodstop-tot-usb-music-controller-met-raspberry-pi-pico-2-en-hidden-features/" target="_blank">using a nicely industrial bit of kit to house everything.</a></p>
+<p>The build is based around a Raspberry Pi Pico 2. [Bas] kicked off the project by hooking it up to a KY-040 rotary encoder, hoping to build a simple volume knob for the computer. This was readily achieved by setting up the microcontroller to fire off <em>Volume Up</em> and <em>Volume Down</em> commands as a USB HID device when the knob was turned. Pushing the encoder&#8217;s button was setup to send off the <em>Mute</em> command.</p>
+<p>With the functionality complete, [Bas] installed the encoder and microcontroller in a cat food tin. It worked, but was rather inelegant. The device deserved better, so [Bas] instead put the electronics inside a housing for an industrial emergency stop button. An additional push button was also added to the device, with three simple functions. One press for CTRL-C (Cut), two presses for CTRL-V (Paste), and three presses to type out [Bas]&#8217;s name and address details. One button thus provided significant added productivity.</p>
+<p>The USB knob remains a popular build, both because they&#8217;re not something you come across every day and because <a href="https://hackaday.com/2019/03/19/a-classy-usb-knob-for-the-discerning-computerist/">they&#8217;re really easy to build and customize to your own needs.</a></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435482</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg" medium="image">
+			<media:title type="html">Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Heroes of Might and Magic II Ported to the ZX Evolution</title>
+		<link>https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/</link>
+					<comments>https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/#respond</comments>
+		
+		<dc:creator><![CDATA[Zoe Skyforest]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 16:30:26 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Retrocomputing]]></category>
+		<category><![CDATA[ESP32]]></category>
+		<category><![CDATA[fpga]]></category>
+		<category><![CDATA[zx evolution]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435504</guid>
+
+					<description><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg 1024w, https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg?resize=800,449 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435549" data-permalink="https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/hmm2-loading/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg" data-orig-size="1024,575" data-comments-opened="1" data-image-title="hmm2-loading" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg?w=800" /></div>Heroes of Might and Magic II was released in 1996 for MS-DOS, Windows, and classic MacOS. [Andrew Lazarev] has recently been working to port the classic game to the ZX <a href="https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg 1024w, https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg?resize=800,449 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435549" data-permalink="https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/hmm2-loading/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg" data-orig-size="1024,575" data-comments-opened="1" data-image-title="hmm2-loading" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg?w=800" /></div><p><em>Heroes of Might and Magic II</em> was released in 1996 for MS-DOS, Windows, and classic MacOS. <a href="https://zx-evolution.com/en/our-products-en/heroes-2-vdac4-en/" target="_blank">[Andrew Lazarev] has recently been working to port the classic game to the ZX Evolution.</a></p>
+<p>If you&#8217;re unfamiliar with the ZX Evolution, it&#8217;s a mini-ITX computer intended to be a clone of the ZX Spectrum, based on an FPGA. It can be kitted out with the VDAC4, a video add-on board based on the ESP32, Tang Nano 20K FPGA, and the BL616. This gave [Andrew] the option to port the fheroes2 game engine to run natively on the ESP32, with a FT812-compatible video core running on the FPGA.</p>
+<p>As for the Spectrum-like hardware itself, the Z80 is pressed into service to act as a loader for the game and running an SD-card file server. Functionality of the port is good, with all 144 maps playable at around 30 FPS. However, it&#8217;s worth noting that the port really takes advantage of the modern hardware that makes up the ZX Evolution, and would never run on original ZX Spectrum hardware. Files are <a href="https://github.com/andrewinsidelazarev/HMM2-VDAC4" target="_blank">on GitHub</a> for the curious.</p>
+<p>Is this the easiest way to play <em>Heroes of Might and Magic II</em>? Probably not, but it&#8217;s sometimes fun to see <a href="https://hackaday.com/2026/09/10/lara-croft-on-a-microcontroller/">old games ported to new weird platforms.</a> If you&#8217;re working on similar projects, hit us up <a href="http://hackaday.com/submit-a-tip">on the tipsline.</a></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435504</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg" medium="image">
+			<media:title type="html">hmm2-loading</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Random Bits From Nuclear Decay Made Publicly Available</title>
+		<link>https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/</link>
+					<comments>https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/#comments</comments>
+		
+		<dc:creator><![CDATA[Zoe Skyforest]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 12:00:50 +0000</pubDate>
+				<category><![CDATA[internet hacks]]></category>
+		<category><![CDATA[decay]]></category>
+		<category><![CDATA[geiger counter]]></category>
+		<category><![CDATA[random]]></category>
+		<category><![CDATA[randomness]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435485</guid>
+
+					<description><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png 1698w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?resize=800,449 800w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?resize=1536,863 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435536" data-permalink="https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/screenshot-2026-12-17-155212/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png" data-orig-size="1698,954" data-comments-opened="1" data-image-title="Screenshot 2026-12-17 155212" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?w=800" /></div>There are plenty of ways to get pseudo-random numbers out of your computer. If you want something truly random, though, you probably want to go ahead and rely on some <a href="https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png 1698w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?resize=800,449 800w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?resize=1536,863 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435536" data-permalink="https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/screenshot-2026-12-17-155212/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png" data-orig-size="1698,954" data-comments-opened="1" data-image-title="Screenshot 2026-12-17 155212" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?w=800" /></div><p>There are plenty of ways to get <em>pseudo-</em>random numbers out of your computer. If you want something <em>truly</em> random, though, you probably want to go ahead and rely on some sort of nuclear decay process. [Julien Bayle] has built a website serving up just that sort of randomness <a href="https://random.julienbayle.net/" target="_blank">which you can access at your pleasure.</a></p>
+<p>The setup is simple enough. [Julien] hooked up a DFRobot Gravity Geiger-Müller counter in his studio in France, where it ticks over around 25 times a minute picking up normal radioactive decays from things like X-rays, cosmic rays, and other sources of background radiation. The counter is hooked up to an Arduino Uno R4 WiFi, which timestamps every time the tube picks up a decay. The timestamps are corrected for oscillator drift and network losses to keep everything accurate. [Julien]&#8217;s site then visualizes this output in a variety of ways, which makes rather an attractive screensaver at the very least. You can also get live stream access to the raw data, <a href="https://random.julienbayle.net/api/bits?n=256&amp;detail=1" target="_blank">here</a>, if you need it.</p>
+<p>Just note that while the random data feed <em>is </em>publicly available, which means it&#8217;s not really suitable for cryptographic use. If that&#8217;s your desire, you might need to roll your own solution instead. Have you tried lava lamps? <a href="https://hackaday.com/2018/01/04/the-grooviest-random-number-generator-ever/">Some of the professionals apparently swear by them, as it turns out.</a></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/feed/</wfw:commentRss>
+			<slash:comments>13</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435485</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png" medium="image">
+			<media:title type="html">Screenshot 2026-12-17 155212</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>A Bluetooth Bridge For Google Stadia Controllers</title>
+		<link>https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/</link>
+					<comments>https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/#comments</comments>
+		
+		<dc:creator><![CDATA[Tom Nardi]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 09:00:19 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Peripherals Hacks]]></category>
+		<category><![CDATA[bluetooth]]></category>
+		<category><![CDATA[bluetooth gamepad]]></category>
+		<category><![CDATA[Stadia]]></category>
+		<category><![CDATA[xbox controller]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435423</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg 800w, https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="571332" data-permalink="https://hackaday.com/2023/01/15/stadia-says-goodbye-with-bluetooth-and-crap-game/stadia_feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="stadia_feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg?w=800" /></div>Google is notorious for bailing on products which aren&#8217;t performing they way they hoped, so the news that they would be shuttering their Stadia game streaming service back in 2023 <a href="https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg 800w, https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="571332" data-permalink="https://hackaday.com/2023/01/15/stadia-says-goodbye-with-bluetooth-and-crap-game/stadia_feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="stadia_feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg?w=800" /></div><p>Google is notorious for bailing on products which aren&#8217;t performing they way they hoped, so the news that they would be shuttering their Stadia game streaming service back in 2023 was hardly a surprise. But it did leave users wondering what they would do with the Internet-connected game controllers that the service used. At first it seemed like they would become e-waste, but to their credit, Google did release a firmware update for the Stadia controller that let it function as a standard Bluetooth input device.</p>
+<p>The controller&#8217;s Bluetooth mode does have a few technical issues however, and they bothered [Lars Englund] enough that <a href="https://github.com/larsenglund/stadia-s3-bridge" target="_blank">he decided to do something about it</a>. Modifying the controller itself would have been tricky &#8212; <a href="https://hackaday.com/2021/01/10/careful-drilling-keeps-stadia-from-listening-in/">in part because of how ridiculously difficult it is to even open the thing</a> &#8212; so he approached the problem from the opposite direction by creating a dedicated receiver for the controller that&#8217;s able to smooth out some of the rough spots.</p>
+<p><a href="https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1435524" data-permalink="https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/stadiabridge_detail/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png" data-orig-size="588,541" data-comments-opened="1" data-image-title="stadiabridge_detail" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png?w=588" class="alignright size-medium wp-image-1435524" src="https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png?w=400" alt="" width="400" height="368" srcset="https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png 588w, https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png?resize=250,230 250w, https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png?resize=400,368 400w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a>So what exactly are the issues that need to be addressed? According to [Lars], the root of the problem seems to be that the computer (in his case, running Windows) sees it as a generic Bluetooth controller. That doesn&#8217;t seem like it would be an issue, but he points out that there are games that won&#8217;t acknowledge it because they&#8217;ve been programmed to look for something more specific such as an Xbox controller. Similarly, while the Bluetooth driver for the Xbox controller supports advanced functions such as rumble, the generic driver doesn&#8217;t.</p>
+<p>The solution to the problem seemed easy enough &#8212; make it so the operating system sees the Stadia hardware as an Xbox controller. So that&#8217;s precisely what the bridge does. Instead of connecting directly to the computer, the Stadia controller links up to the ESP32 over Bluetooth, which in turn interprets its output and conveys it to the host OS as if it was coming from an Xbox pad. A web dashboard lets you pair up to four Stadia controllers to the bridge at one time, and there&#8217;s even support for some quality of life features like being able to see the battery level for each of them.</p>
+<p><a href="https://hackaday.com/2023/01/15/stadia-says-goodbye-with-bluetooth-and-crap-game/">Stadia went out like it lived,</a> with a whimper. We&#8217;re glad to see people <a href="https://hackaday.com/2023/02/13/stadia-controllers-two-extra-buttons-get-seen-with-webhid/">still hacking around with the hardware though</a>, and it&#8217;s interesting to think <a href="https://hackaday.com/2026/03/25/stadia-controller-reborn-as-bluetooth-gamepad-adapter/">the controllers may be getting more use now</a> than they did back when the service was still live.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435423</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg" medium="image">
+			<media:title type="html">stadia_feat</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png?w=400" medium="image" />
+	</item>
+		<item>
+		<title>WiFi Detector Uses Vintage Analog Dial</title>
+		<link>https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/</link>
+					<comments>https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/#comments</comments>
+		
+		<dc:creator><![CDATA[Zoe Skyforest]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 06:00:22 +0000</pubDate>
+				<category><![CDATA[Wireless Hacks]]></category>
+		<category><![CDATA[2.4ghz]]></category>
+		<category><![CDATA[ad8317]]></category>
+		<category><![CDATA[wi-fi]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435489</guid>
+
+					<description><![CDATA[<div><img width="800" height="451" src="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" data-attachment-id="1435555" data-permalink="https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/meter_image_1-1/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png" data-orig-size="2480,1398" data-comments-opened="1" data-image-title="Meter_image_1 (1)" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800" /></div>Have you ever wanted to detect the presence of WiFi networks in the area in an old-school, anachronistic way? Then you might like this project from [Evan Howard], [Jordan Chopski], <a href="https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="451" src="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" data-attachment-id="1435555" data-permalink="https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/meter_image_1-1/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png" data-orig-size="2480,1398" data-comments-opened="1" data-image-title="Meter_image_1 (1)" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800" /></div><p>Have you ever wanted to detect the presence of WiFi networks in the area in an old-school, anachronistic way? <a href="https://github.com/OSHE-Github/Radar-Detector" target="_blank">Then you might like this project from [Evan Howard], [Jordan Chopski], and [Hank Van Ast].</a></p>
+<p>The goal of the project was to develop an open-source radar detector, capable of picking up Ka, K, and X-band signals and inform the user. Initial development took the project down a road that was a little too expensive, so the project was redefined to be a simpler WiFi detector. It works by capturing signals via a 2.4 GHz antenna feeding into an AD8317 demodulating logarithmic amplifier, which returns an 0.4 V to 1.6 V signal depending on the strength of signal found in the selected frequency. That voltage is fed into an Arduino Nano, which then drives an old DC volt-ammeter from the Central Scientific Company that was made some time before World War II. The needle moves depending on the detected level of signal in the chosen frequency band.</p>
+<p>The size and heft of the classic meter means this isn&#8217;t a particularly portable device, but it&#8217;s a fun conversation piece and one that taught the team some useful embedded development skills. If you want to get serious about detecting local WiFi signals, consider building yourself <a href="https://hackaday.com/2025/12/04/build-a-pocket-sized-wi-fi-analyzer/">a more capable pocket-sized analyzer</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435489</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png" medium="image">
+			<media:title type="html">Meter_image_1 (1)</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>The Best Paper For Toner Transfer</title>
+		<link>https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/</link>
+					<comments>https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/#comments</comments>
+		
+		<dc:creator><![CDATA[Jenny List]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 03:00:57 +0000</pubDate>
+				<category><![CDATA[chemistry hacks]]></category>
+		<category><![CDATA[PCB Hacks]]></category>
+		<category><![CDATA[etching]]></category>
+		<category><![CDATA[pcb]]></category>
+		<category><![CDATA[toner transfer]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1435434</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435446" data-permalink="https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/toner-transfer-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="toner-transfer-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?w=800" /></div>We&#8217;ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the <a href="https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1435446" data-permalink="https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/toner-transfer-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="toner-transfer-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?w=800" /></div><p>We&#8217;ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the excess toner to melt onto the copper and form etch resist. But behind that simple description lie a wealth of tips and tricks, and <a href="https://www.youtube.com/watch?v=WacKevbCovQ" target="_blank">[Bettina Neumryr] is here with hers</a>. What paper is the best, how should you prepare the image, and what&#8217;s the best transfer technique?</p>
+<p>Starting with a magazine PCB scan that&#8217;s her trademark in building old published projects, we see her GIMP technique for cleaning up the scan. After experimenting with many different she uses an expensive high quality glossy laser printer paper intended for colour prints, and sets her printer for the highest possible resolution. Instead of the expected iron, she uses a laminator, passing the board through the machine several times. Removing the paper with warm water, there&#8217;s a PCB ready to etch. The results are, we have to say, beautiful.</p>
+<p>The video is below the break, and is stuffed with tips from someone who evidently puts a lot of care and attention into their work. If you&#8217;re looking at toner transfer, you should watch it.</p>
+<p><span id="more-1435434"></span></p>
+<p><iframe loading="lazy" title="Best Printer &amp; Paper for Toner Transfer PCBs - Printed Circuit Boards" width="800" height="450" src="https://www.youtube.com/embed/WacKevbCovQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/feed/</wfw:commentRss>
+			<slash:comments>16</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1435434</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg" medium="image">
+			<media:title type="html">toner-transfer-featured</media:title>
+		</media:content>
+	</item>
+	</channel>
+</rss>
