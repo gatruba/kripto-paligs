@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kripto Palīgs">
+<meta name="theme-color" content="#0a0e16">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="icon" href="assets/logo.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://api.coingecko.com https://api.binance.com https://data-api.binance.vision https://translate.googleapis.com https://api.frankfurter.dev https://api.dexscreener.com">
+<title>Kripto Palīgs</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="detail.css">
+<link rel="stylesheet" href="news.css">
+<link rel="stylesheet" href="jev.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0a0e16">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="assets/logo.png" alt="" class="logo">
+    <div>
+      <div class="title">Kripto Palīgs</div>
+      <div class="subtitle">Top 100 kriptovalūtas</div>
+    </div>
+  </div>
+
+  <div class="currency" id="currency">
+    <button data-cur="usd" class="active">$ USD</button>
+    <button data-cur="eur">€ EUR</button>
+  </div>
+
+  <div class="refresh-area">
+    <div class="updated">
+      <span class="dot" id="statusDot"></span>
+      <div>
+        <div class="upd-label">Cenas atjaunotas</div>
+        <div class="upd-time" id="updatedTime">ielādē…</div>
+      </div>
+    </div>
+    <button class="phone-btn" id="jevBtn" title="JEV AI treidošana (virtuālā nauda)">🤖 JEV</button>
+    <button class="phone-btn news-btn" id="newsBtn" title="Ziņas par top 100 kripto un akcijām">📰 Ziņas<span class="n-badge hidden" id="newsBadge"></span></button>
+    <button class="phone-btn hidden" id="phoneBtn" title="Atvērt telefonā"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M16 1H8a3 3 0 0 0-3 3v16a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V4a3 3 0 0 0-3-3zm1 19a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16zm-5-2.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5z"/></svg> Telefonā</button>
+    <button class="refresh" id="refreshBtn" title="Atjaunot cenas">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M17.65 6.35A7.95 7.95 0 0 0 12 4a8 8 0 1 0 7.75 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+      <span>Atjaunot</span>
+    </button>
+  </div>
+</header>
+
+<nav class="toolbar">
+  <div class="periods" id="periods">
+    <button data-p="1m">1 minūte</button>
+    <button data-p="1h">1 stunda</button>
+    <button data-p="1d" class="active">1 diena</button>
+    <button data-p="2d">2 dienas</button>
+    <button data-p="3d">3 dienas</button>
+    <button data-p="1w">1 nedēļa</button>
+    <button data-p="1mo">1 mēnesis</button>
+    <button data-p="1y">1 gads</button>
+    <button data-p="3y">3 gadi</button>
+    <button data-p="10y">10 gadi</button>
+  </div>
+  <div class="tools">
+    <div class="sort" id="sort">
+      <button data-s="market_cap_desc" class="active" title="Top 100 pēc tirgus vērtības (cik daudz tiek turēts)">Tirgus vērtība</button>
+      <button data-s="volume_desc" title="Kārtot pēc apgrozījuma">Apgrozījums</button>
+      <span class="volp" id="volp">
+        <button data-v="1d">1 diena</button>
+        <button data-v="1w">1 nedēļa</button>
+        <button data-v="1y">1 gads</button>
+      </span>
+    </div>
+    <div class="sort stk"><button id="stocksBtn" title="Rādīt arī lielākās akcijas (Apple, Nvidia…) kopā ar kripto">+ Akcijas</button></div>
+    <input id="search" type="search" placeholder="Meklēt…">
+  </div>
+</nav>
+
+<section class="overview">
+  <div class="ov-head">
+    <div class="ov-title" id="ovTitle">Izmaiņas: 1 diena</div>
+    <div class="ov-stats" id="ovStats"></div>
+  </div>
+  <div class="ov-chart" id="ovChart"></div>
+  <div class="ov-note" id="ovNote"></div>
+</section>
+
+<div class="banner hidden" id="banner"></div>
+
+<main>
+  <div class="thead">
+    <div class="c-pin"></div>
+    <div class="c-rank">#</div>
+    <div class="c-name">Monēta</div>
+    <div class="c-price">Cena</div>
+    <div class="c-chg" id="chgHead">1 diena</div>
+    <div class="c-bar">Peļņa / zaudējumi</div>
+    <div class="c-mcap">Tirgus vērtība</div>
+    <div class="c-vol" id="volHead">Apgrozījums 24h</div>
+    <div class="c-time">Cena atjaunota</div>
+  </div>
+  <div id="list"></div>
+</main>
+
+<section class="news hidden" id="news"></section>
+<section class="jev hidden" id="jev"></section>
+<section class="detail hidden" id="detail"></section>
+<div class="tooltip hidden" id="tooltip"></div>
+<div class="modal hidden" id="phoneModal">
+  <div class="modal-box">
+    <button class="close" title="Aizvērt">✕</button>
+    <h3>Atvērt telefonā</h3>
+    <img id="phoneQr" alt="QR kods">
+    <div class="phone-url" id="phoneUrl"></div>
+    <ol>
+      <li>Telefonam jābūt tajā pašā WiFi, kur dators.</li>
+      <li>Nofotografē QR kodu ar iPhone kameru vai ieraksti adresi Safari.</li>
+      <li>Safari spied „Kopīgot” → „Pievienot sākuma ekrānam”, tad būs ikona kā aplikācijai.</li>
+    </ol>
+    <div class="phone-note">Strādā, kamēr datorā šī aplikācija ir atvērta. Zvaigznītes ir kopīgas datoram un telefonam.</div>
+    <div class="phone-note warn hidden" id="phoneWarn">Telefona savienojums vēl nav gatavs — pārstartē aplikāciju.</div>
+  </div>
+</div>
+<footer>Dati: CoinGecko (cenas, top 100), Binance (1 minūte, vēsture), Kraken (sena vēsture), ECB (EUR kurss vēsturei). Cenas atjaunojas, kad atver aplikāciju, kad spied Atjaunot, un pašas reizi dienā. Visi dati ir bez maksas.</footer>
+<script src="hosted.js"></script>
+</body>
+</html>

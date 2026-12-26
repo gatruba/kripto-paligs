@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+		>
+
+<channel>
+	<title>Blog &#8211; Hackaday</title>
+	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
+	<link>https://hackaday.com</link>
+	<description>Fresh hacks every day</description>
+	<lastBuildDate>Sat, 26 Dec 2026 06:42:07 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+<site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>Improving Atari Video Output By Several Decades</title>
+		<link>https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/</link>
+					<comments>https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/#comments</comments>
+		
+		<dc:creator><![CDATA[Bryan Cockfield]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 12:00:07 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[Retrocomputing]]></category>
+		<category><![CDATA[analog]]></category>
+		<category><![CDATA[atari]]></category>
+		<category><![CDATA[atari 2600]]></category>
+		<category><![CDATA[console mod]]></category>
+		<category><![CDATA[RF]]></category>
+		<category><![CDATA[s-video]]></category>
+		<category><![CDATA[video]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460116</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460118" data-permalink="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/2600-tiara-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="2600-tiara-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" /></div>Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge. <a href="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png 1366w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?resize=800,450 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1460118" data-permalink="https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/2600-tiara-main/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" data-orig-size="1366,768" data-comments-opened="1" data-image-title="2600-tiara-main" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" /></div><p>Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge. Original 2600s mixed the video and audio into a radio frequency signal that could be patched into TVs of the era, but that analog technology has long since disappeared from modern displays. There are several options like stringing together several stages of adapters or <a href="https://lectronz.com/products/tiara-atari-2600-s-video-and-composite-mod-v2" target="_blank">installing a custom chip that outputs more modern video signals</a>.</p>
+<p>The chip from [TheRetroChannel] is called the TIARA and solders directly to the TIA chip on most of the 2600 consoles. The TIA chip is responsible for creating the analog video signal an unmodified Atari produces (among other things) so this chip intercepts that video signal at the source. The Atari is still a very analog machine though, so the signals the first version of the TIARA sent out often had tiny timing issues that could cause a slight blur of the pixels. This is actually the second version of the TIARA which replaces the high-speed buffer with an edge-triggered flip-flop, which clears up this issue and helps to account for the variability among the TIA chips from console to console.</p>
+<p>With the mod installed, retro gamers won&#8217;t need to figure out how to connect the RF output to a more modern display anymore. Instead, the TIARA generates an analog S-video or composite video signal that can be routed to new connectors installed on the case. For the authentic 2600 experience we might recommend a similarly-aged TV with the ability to receive RF signals, but even at the time this type of system was fairly limited.</p>
+<p>Instead, we might recommend a more in-depth console mod for these Ataris like <a href="https://hackaday.com/2026/10/07/handheld-atari-2600-packs-a-crt/">this handheld 2600 which uses the original hardware from the console</a> and pairs it with a mini CRT too.</p>
+<p><span id="more-1460116"></span></p>
+<p><iframe title="New and improved Atari 2600 S-Video and composite mod - TIARA V2" width="800" height="450" src="https://www.youtube.com/embed/gL0L0qhdQPA?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460116</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png" medium="image">
+			<media:title type="html">2600-tiara-main</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Investigating the Purpose of Vertical Pupils in Nocturnal Mammals</title>
+		<link>https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/</link>
+					<comments>https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/#comments</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 09:00:32 +0000</pubDate>
+				<category><![CDATA[Science]]></category>
+		<category><![CDATA[eye]]></category>
+		<category><![CDATA[mammalian]]></category>
+		<category><![CDATA[pupil]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460320</guid>
+
+					<description><![CDATA[<div><img width="800" height="421" src="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png 1866w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=250,131 250w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=400,210 400w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=800,421 800w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=1536,808 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460331" data-permalink="https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png" data-orig-size="1866,981" data-comments-opened="1" data-image-title="pupil_shapes_mammals_parsons_et_al_proceedings_b_2026" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?w=800" /></div>Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an <a href="https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="421" src="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png 1866w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=250,131 250w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=400,210 400w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=800,421 800w, https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?resize=1536,808 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460331" data-permalink="https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png" data-orig-size="1866,981" data-comments-opened="1" data-image-title="pupil_shapes_mammals_parsons_et_al_proceedings_b_2026" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?w=800" /></div><p>Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an important optimization that determines not only how much light hits the retina, but also which parts of the retina. In the case of vertical pupils as seen with nocturnal mammals &#8211; including our domestic <em>Felis catus</em> house tiger &#8211; the theory was often that this would protect their retinas against bright light, but as <a href="https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of" target="_blank">a study</a> by [Jesse J. Parsons] et al. shows it&#8217;s more likely to optimize the light amount reaching its peripheral areas.</p>
+<figure id="attachment_1460330" aria-describedby="caption-attachment-1460330" style="width: 300px" class="wp-caption alignright"><img loading="lazy" decoding="async" data-attachment-id="1460330" data-permalink="https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/cat_pupil_miskatonic_wikimedia_cropped/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/cat_pupil_miskatonic_wikimedia_cropped.jpg" data-orig-size="245,245" data-comments-opened="1" data-image-title="cat_pupil_miskatonic_wikimedia_cropped" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/cat_pupil_miskatonic_wikimedia_cropped.jpg?w=245" class="wp-image-1460330 " src="https://hackaday.com/wp-content/uploads/2026/12/cat_pupil_miskatonic_wikimedia_cropped.jpg?w=245" alt="Cat pupil close-up. (Credit: Miskatonic, Wikimedia)" width="300" height="300" /><figcaption id="caption-attachment-1460330" class="wp-caption-text">Cat pupil close-up. (Credit: <a href="https://commons.wikimedia.org/wiki/File:Catpupil03042006.jpg" target="_blank">Miskatonic</a>, Wikimedia)</figcaption></figure>
+<p>Unlike a digital camera sensor where each element is functionality identical, a mammalian retina has distinct areas, with the <a href="https://en.wikipedia.org/wiki/Fovea_centralis" target="_blank">fovea centralis</a> being the sole area where sharp (color) vision is possible, while the peripheral retina is optimized for highly sensitive but monochrome vision. Correspondingly how much light reaches the retina is less important in especially dim light adapted animals than which parts of the retina are illuminated.</p>
+<p>What [Parsons] et al. found was that a simulated <em>F. catus</em> eye model showed an 11% increase in light received by these peripheral regions compared to a round retina. This would seem to be the primary evolutionary impetus for having a vertical pupil, much like how horizontal pupils in prey animals improves the detection of potential predators along the horizontal axis, while also conferring similar peripheral illumination benefits.</p>
+<p>These findings are interesting in the context of e.g. crepuscular hunters like the many fox species in the clade <a href="https://en.wikipedia.org/wiki/Caninae" target="_blank">caninae</a>, who have round pupils even though they usually hunt in dim light. While for red foxes the argument can be made that they use their excellent sense of hearing and smell more than their vision, the rather similar coyotes tend to more often hunt in groups, something which confers its own benefits. The nocturnally hunting grey wolves have taken this to the extreme with large packs of individuals, capable of overwhelming large prey animals.</p>
+<p>Although associated with solitary nocturnal hunters like the various feline species who&#8217;d benefit from having more optimized visual acuity to stalk their prey with, various non-carnivorous mammals also have vertical slit pupils, including herbivores like koalas. From the pupil shape distribution across the species investigated in the paper it&#8217;s clear that it&#8217;s a property that appears to have evolved separately across different families due to different evolutionary pressures, rather than something as simplistic as being a prey or predatory animal.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460320</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png" medium="image">
+			<media:title type="html">pupil_shapes_mammals_parsons_et_al_proceedings_b_2026</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/cat_pupil_miskatonic_wikimedia_cropped.jpg?w=245" medium="image">
+			<media:title type="html">Cat pupil close-up. (Credit: Miskatonic, Wikimedia)</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Sunset Vibes with a Camper Van Night Light</title>
+		<link>https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/</link>
+					<comments>https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/#respond</comments>
+		
+		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 06:00:00 +0000</pubDate>
+				<category><![CDATA[Arduino Hacks]]></category>
+		<category><![CDATA[LED Hacks]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[arduino nano]]></category>
+		<category><![CDATA[camper van]]></category>
+		<category><![CDATA[night light]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460190</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" class="attachment-large size-large wp-post-image" alt="sunset backlit camper van" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg 1187w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460202" data-permalink="https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/screenshot-2026-12-24-115557/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" data-orig-size="1187,667" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="sunsetvanlamp-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" /></div>We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is &#8220;farming aura&#8221; as the cool kids might say. This <a href="https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" class="attachment-large size-large wp-post-image" alt="sunset backlit camper van" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg 1187w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460202" data-permalink="https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/screenshot-2026-12-24-115557/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" data-orig-size="1187,667" data-comments-opened="1" data-image-meta="{&quot;orientation&quot;:&quot;1&quot;}" data-image-title="sunsetvanlamp-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg?w=800" /></div><p>We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a <a href="https://sentouka008.github.io/camper-van-sunset-lamp/" target="_blank">beautiful project</a> that is &#8220;farming aura&#8221; as the cool kids might say.</p>
+<p>This custom night light includes 7 &#8220;moods&#8221; to include sunset and northern lights depending on what you feel like. It is based on an Arduino Nano and a ring of 35 WS2813B LEDs and uses the open-source FastLED firmware.  Everything is controlled by one button; one click advances the mode, two clicks changes the brightness, three clicks sets a 30 minute sleep timer and holding the button activates and sun set/sun rise mode.</p>
+<p>It even remembers the last mode it was between power cycles by leveraging the EEPROM on the Arduino Nano. This is a nice touch. The project is very accessible and well <a href="https://github.com/Sentouka008/camper-van-sunset-lamp" target="_blank">documented on github</a> if you want to build it.</p>
+<p>There are no shortage of projects for <a href="https://hackaday.com/2011/06/20/turning-spotlights-into-soft-led-nightlights/">low output night time domestic navigation</a>.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460190</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg" medium="image">
+			<media:title type="html">sunsetvanlamp-feature</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>WeAreAllScrewed Is the Fallout Simulator You Wish We Didn&#8217;t Need</title>
+		<link>https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/</link>
+					<comments>https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/#comments</comments>
+		
+		<dc:creator><![CDATA[Tyler August]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 03:00:00 +0000</pubDate>
+				<category><![CDATA[Games]]></category>
+		<category><![CDATA[browser game]]></category>
+		<category><![CDATA[global thermonuclear war]]></category>
+		<category><![CDATA[simulation]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459853</guid>
+
+					<description><![CDATA[<div><img width="800" height="398" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png 1874w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=250,124 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=400,199 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=800,398 800w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=1536,764 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459861" data-permalink="https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/screenshot-2026-12-23-at-11-21-45-we-are-all-screwed-nuclear-fallout-catastrophe-simulator/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png" data-orig-size="1874,932" data-comments-opened="1" data-image-title="Screenshot 2026-12-23 at 11-21-45 We Are All Screwed – Nuclear Fallout &amp;amp; Catastrophe Simulator" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?w=800" /></div>Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to <a href="https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="398" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png 1874w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=250,124 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=400,199 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=800,398 800w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?resize=1536,764 1536w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1459861" data-permalink="https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/screenshot-2026-12-23-at-11-21-45-we-are-all-screwed-nuclear-fallout-catastrophe-simulator/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png" data-orig-size="1874,932" data-comments-opened="1" data-image-title="Screenshot 2026-12-23 at 11-21-45 We Are All Screwed – Nuclear Fallout &amp;amp; Catastrophe Simulator" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?w=800" /></div><p>Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to the point that [Brian McLoughlin] managed to fit <a href="https://weareallscrewed.com" target="_blank">the local-running browser-based catastrophe simulator WeAreAllScrewed</a> in just 2.4 MB &#8212; plus another 0.8 MB to fetch live winds so you know which way to flee.</p>
+<p>You can set off a nuke from a list of American or Russian nuclear weapons anywhere on the map, or let it geolocate a bomb on your house. Since this application runs locally in-browser, that should be private. Unfortunately the strategic exchange simulation is rather limited, only having a handful of targets in the USA and notably not including the absolute pasting Europe would receive in such a conflict. That&#8217;s more to do with the UI limitations: an actual exchange would include thousands of overlapping blasts and fallout plumes, and it&#8217;d be hard to see much on the small mobile screens most people use these days.</p>
+<p>Still, seeing potential fallout plumes with built-in decay curves to help you know when it might be safe to go outside and what sort of shelter you&#8217;d best hide in does have a certain morbid fascination, and WeAreAllScrewed does not limit itself to human-made catastrophes! If you wanted to see where the dust plume from the Yellowstone Supervolcano&#8211; or other major volcanoes&#8211; might go, you can try that here. If you ever wondered what meteors ranging from Tunguska to the Chixulub impactor would do to London, well, that&#8217;s an option too.</p>
+<p>This one might count as a holiday hack for dedicated fans of Weird Al Yankovic, but nobody else. Meanwhile if you spend nights worrying if a nuke has gone off, <a href="https://hackaday.com/2025/06/22/has-a-nuke-gone-off-indicator/">there was a hack for that</a> a while back. If you&#8217;re that <a href="https://hackaday.com/2023/04/06/if-they-fire-the-nukes-will-they-even-work/">if they fire the nukes, they won&#8217;t even work</a>, we can&#8217;t give you much hope on that front&#8211; even a high failure rate is going to end the world as we know it.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/feed/</wfw:commentRss>
+			<slash:comments>12</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459853</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png" medium="image">
+			<media:title type="html">Screenshot 2026-12-23 at 11-21-45 We Are All Screwed – Nuclear Fallout &#38; Catastrophe Simulator</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>ESP8266 DNS Blocker Makes a Hash of Ads</title>
+		<link>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/</link>
+					<comments>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/#comments</comments>
+		
+		<dc:creator><![CDATA[Tyler August]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+				<category><![CDATA[Network Hacks]]></category>
+		<category><![CDATA[ad blocking]]></category>
+		<category><![CDATA[esp32-C3]]></category>
+		<category><![CDATA[ESP8266]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1459925</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1082715" data-permalink="https://hackaday.com/2026/05/08/the-esp8266-gets-an-os-and-its-familiar/esp8266-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="esp8266-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" /></div>There&#8217;s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style <a href="https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1082715" data-permalink="https://hackaday.com/2026/05/08/the-esp8266-gets-an-os-and-its-familiar/esp8266-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="esp8266-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" /></div><p>There&#8217;s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style DNS ad-blocker, as [M-Abozaid] put together one for the <a href="https://github.com/M-Abozaid/esp32-c3-adblock" target="_blank">ESP32-C3 a while back</a>, that even runs on ESP8266.</p>
+<p>You might be wondering how the tiny memory of the ESP32-C3 can hold any appreciable number of addresses to perform the lookup necessary for this kind of network-level ad-block&#8211; to say nothing of the 8266. Sure, with an -S3 and the optional PSRAM you could hold a healthy list of strings, but these cheaper chips don&#8217;t do PSRAM. Instead [M-Abozaid] used a clever trick in which the lookup doesn&#8217;t care about URL strings at all: it cares about hashes.</p>
+<p>Specifically, the block-list is stored as 40-bit hashes on the chip&#8217;s flash memory, all sorted, and the chip does a binary search when called. This lets you cram a decently large blocklist onto a tiny microcontroller: a hundred forty thousand domains take about 0.7 MB of flash, and the matching process only uses about 50 kB of RAM, returning a result in around 10 ms. Obviously you&#8217;re not going to be using this on a big institutional network, but for home use, you&#8217;re not likely to ever notice the delay.</p>
+<p>It should not suprize us that Expressif&#8217;s powerful little MCUs can be used like this&#8211; we featured an<a href="https://hackaday.com/2014/11/15/running-a-web-server-on-the-esp8266/"> ESP8266 web server a dozen years back, </a>and plenty of challenging hacks since then, but its still weird to see an MCU in a role some us still have <a href="https://hackaday.com/2025/06/02/what-use-is-an-original-raspberry-pi/">our original Raspberry Pi</a>&#8216;s still trucking away in.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/feed/</wfw:commentRss>
+			<slash:comments>13</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1459925</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg" medium="image">
+			<media:title type="html">esp8266-featured</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>It’s a Christmas E-ink Bauble Miracle!</title>
+		<link>https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/</link>
+					<comments>https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/#respond</comments>
+		
+		<dc:creator><![CDATA[Erin Kennedy]]></dc:creator>
+		<pubDate>Fri, 25 Dec 2026 21:00:07 +0000</pubDate>
+				<category><![CDATA[Holiday Hacks]]></category>
+		<category><![CDATA[bauble]]></category>
+		<category><![CDATA[christmas]]></category>
+		<category><![CDATA[Christmas decoration]]></category>
+		<category><![CDATA[e-ink]]></category>
+		<category><![CDATA[ESP32]]></category>
+		<category><![CDATA[ornament]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460259</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" class="attachment-large size-large wp-post-image" alt="An e-ink ornament on a Christmas tree, enclosed in an aluminum teardrop shape enclosure" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460267" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/eink_bauble/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;eink_bauble&quot;}" data-image-title="eink_bauble" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" /></div>[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series <a href="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" class="attachment-large size-large wp-post-image" alt="An e-ink ornament on a Christmas tree, enclosed in an aluminum teardrop shape enclosure" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg 1200w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460267" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/eink_bauble/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" data-orig-size="1200,675" data-comments-opened="1" data-image-meta="{&quot;title&quot;:&quot;eink_bauble&quot;}" data-image-title="eink_bauble" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" /></div><p>[Carl Bugeja] was <a href="https://www.youtube.com/watch?v=Cv4TAnJEOos" target="_blank" rel="noopener" target="_blank">on the quest to make a Christmas bauble</a> for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series of miracles to complete and deliver the gift before Christmas.</p>
+<p>The project started with a few requirements: look cool, display photos, and last the entire holiday on one charge. To accomplish this, [Carl Bugeja] selected a six colour round e-ink display, which can display twelve colours through dithering. A custom circuit board contains the display driver, lithium-polymer battery charger, USB-C, an ESP32-C6-Mini, and a cutout for the battery to sit in.</p>
+<p><img loading="lazy" decoding="async" data-attachment-id="1460268" data-permalink="https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/screenshot-2026-12-24-at-9-59-20-pm/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png" data-orig-size="870,850" data-comments-opened="1" data-image-title="Screenshot 2026-12-24 at 9.59.20 PM" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=640" class="size-medium wp-image-1460268 alignright" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=400" alt="Red circuit board in the shape of a circle with a cutout for the battery" width="400" height="391" srcset="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png 870w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=250,244 250w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=400,391 400w, https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?resize=640,625 640w" sizes="auto, (max-width: 400px) 100vw, 400px" />The device uses just 97 µA while in sleep mode, waking up every 30 minutes to change the photo. The low power consumption was achieved using two voltage regulators: one for the display and the other for the MCU, which allowed the display to be turned off while in sleep mode.</p>
+<p>A teardrop shaped bezel with a transparent lens forms the enclosure, milled from anodized aluminum (with a holly laser-engraved onto it, too). The tolerances of the milled enclosure were different from the 3D printed prototype, and ended up shattering the display. Thankfully, [Carl] had a spare.</p>
+<p>With only three days remaining, a new revision of the circuit board arrived. Upon enclosing it, the display shattered again, this time due to the small addition of height from the solder on the standoffs.</p>
+<p>Time for a miracle, with only one display left. [Carl] added a 3D printed spacer, and assembled both halves with glue. With much anticipation, it all worked! The gift was delivered with a few hours remaining, and received as one of the best baubles. Mission accomplished!</p>
+<p>In the spirit of down to the wire Christmas ornaments, <a href="https://hackaday.com/2021/12/16/christmas-lithophanes-make-neat-decorations/">you might consider making your own 3D printed lithopanes</a>.</p>
+<p><span id="more-1460259"></span></p>
+<p><iframe loading="lazy" title="I Put a Full-Color E-Ink Screen in a Christmas Bauble" width="800" height="450" src="https://www.youtube.com/embed/Cv4TAnJEOos?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460259</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg" medium="image">
+			<media:title type="html">eink_bauble</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=400" medium="image">
+			<media:title type="html">Red circuit board in the shape of a circle with a cutout for the battery</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>The Curiosity Rover Becomes Longest Operating Mars Surface Mission</title>
+		<link>https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/</link>
+					<comments>https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/#comments</comments>
+		
+		<dc:creator><![CDATA[Maya Posch]]></dc:creator>
+		<pubDate>Fri, 25 Dec 2026 18:00:25 +0000</pubDate>
+				<category><![CDATA[Space]]></category>
+		<category><![CDATA[Curiosity]]></category>
+		<category><![CDATA[curiosity rover]]></category>
+		<category><![CDATA[mars]]></category>
+		<category><![CDATA[mars rover]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460071</guid>
+
+					<description><![CDATA[<div><img width="800" height="428" src="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg 1065w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=250,134 250w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=400,214 400w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=800,428 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460090" data-permalink="https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/mars_curiosity_rover_nasa/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" data-orig-size="1065,570" data-comments-opened="1" data-image-title="mars_curiosity_rover_nasa" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" /></div>Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going strong <a href="https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="428" src="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg 1065w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=250,134 250w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=400,214 400w, https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?resize=800,428 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1460090" data-permalink="https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/mars_curiosity_rover_nasa/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" data-orig-size="1065,570" data-comments-opened="1" data-image-title="mars_curiosity_rover_nasa" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" /></div><p>Although the <em>Perseverance</em> rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its <em>Ingenuity</em> helicopter buddy, the <em>Curiosity</em> rover is still going strong since it landed on Aeolis Palus inside the Gale crater on August 6 of 2012. The car-sized rover is still going strong today, which allowed it to break the record for longest operating surface mission on Mars, an event <a href="https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/" target="_blank">marked by NASA with a <em>Curiosity</em> rover selfie</a>.</p>
+<p>The previous record was held by <em>Opportunity</em>, a much smaller (185 kg vs 899 kg) and solar-powered rover that used to scurry around on Mars along with its sibling <em>Spirit</em> until <a href="https://hackaday.com/2018/08/28/martian-dust-storm-may-spell-doom-for-rover/">increasing dust cover</a> on the solar panels along with potential other issues led to us saying farewell to <em>Opportunity</em> in early 2019 when it ceased to respond, an incredible 5,111 sols into its 90 sols mission.</p>
+<p>With <em>Curiosity</em> now well past this count, and powered by a <a href="https://hackaday.com/2023/05/03/nasas-voyager-space-probes-reserve-power-and-the-intricacies-of-rtg-based-power-systems/">radio-isotope generator</a> (RTG) that also keeps its electronics toasty warm during the cold Martian nights, it would seem that this rover is well-equipped as it heads into new territory. Without solar panels to get covered, its lifespan is mostly limited by its multi-mission RTG (MMRTG), which still produces about 100 Watt of the original 110 Watt after passing its minimum rated lifespan at 14 years.</p>
+<p>So far the biggest problem that the rover had to struggle with was a rapid degradation of its wheels, which was addressed by a <a href="https://hackaday.com/2023/05/02/nasas-curiosity-mars-rover-gets-a-major-software-upgrade/">major 2023 firmware update</a> that reduces the amount of steering that the rover has to perform. Overall we&#8217;re fortunate to have <em>Curiosity</em> and its sibling <em>Perseverance</em> on Mars to do not just scientific exploration, but also to <a href="https://hackaday.com/2024/12/02/exploring-the-sounds-and-sights-of-alien-worlds/">record the sounds of Mars</a> in lieu of us Earth-bound humans.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460071</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg" medium="image">
+			<media:title type="html">mars_curiosity_rover_nasa</media:title>
+		</media:content>
+	</item>
+	</channel>
+</rss>
