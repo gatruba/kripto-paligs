@@ -1,0 +1,103 @@
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hacker News: Front Page</title><link>https://news.ycombinator.com/</link><description>Hacker News RSS</description><docs>https://hnrss.org/</docs><generator>hnrss v2.1.1</generator><lastBuildDate>Sat, 02 Jan 2027 18:50:40 +0000</lastBuildDate><atom:link href="https://hnrss.org/frontpage" rel="self" type="application/rss+xml"></atom:link><item><title><![CDATA[ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted]]></title><description><![CDATA[
+<p>Article URL: <a href="https://elbowsapp.ca/">https://elbowsapp.ca/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51162751">https://news.ycombinator.com/item?id=51162751</a></p>
+<p>Points: 38</p>
+<p># Comments: 6</p>
+]]></description><pubDate>Sat, 02 Jan 2027 17:43:10 +0000</pubDate><link>https://elbowsapp.ca/</link><dc:creator>da02</dc:creator><comments>https://news.ycombinator.com/item?id=51162751</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51162751</guid></item><item><title><![CDATA['Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027]]></title><description><![CDATA[
+<p>Article URL: <a href="https://www.polygon.com/public-domain-list-2027/">https://www.polygon.com/public-domain-list-2027/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51162146">https://news.ycombinator.com/item?id=51162146</a></p>
+<p>Points: 130</p>
+<p># Comments: 36</p>
+]]></description><pubDate>Sat, 02 Jan 2027 17:01:50 +0000</pubDate><link>https://www.polygon.com/public-domain-list-2027/</link><dc:creator>speckx</dc:creator><comments>https://news.ycombinator.com/item?id=51162146</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51162146</guid></item><item><title><![CDATA[Tell HN: Going back to hand coding feels great in 2027]]></title><description><![CDATA[
+<p>Tell HN: Going back to hand coding feels great in 2027<p>I had longer break Christmas break in 2026 and for last three weeks and I've spent some time updating my side projects, implementing some stuff for my smart home installation etc. Instead of using AI agents/harnesses/Anthropic trojans etc. I went back in time a bit, installed clean linux distro, vim, few basic necessities etc. and it was a REVELATION. I had so much fun and satisfaction getting stuff done, built - something that I've really missed for past 12-18 months.<p>I've realised that being developer is more of being craftsman rather brute forcer where you throw a lot resources and keep fingers cross that algorithms would find a correct solution. I know I can achieve a lot with AI, but I picked software engineering because I like to build stuff rather than steering bunch of weird creatures and keeping fingers that I won't run of tokens.<p>I strongly suggest for every exhausted, burn-out, unfulfilled, dis-oriented developer/engineer to get back to writing some actual code. Maybe pick a new/old programming language in 2027, try some harder engineering software projects, build something just for fun (like a game), learn new software. Just get your builder spark re-ignited.<p>Also, AI can be great teacher - I'm personally getting back into cryptography. In the past I was just importing libraries and calling functions. Now I want to understand what is p-256 and these curves. Ask for guidance, not code, open editor and have fun :)<p>Happy New Year everyone.</p>
+<hr>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51162049">https://news.ycombinator.com/item?id=51162049</a></p>
+<p>Points: 164</p>
+<p># Comments: 131</p>
+]]></description><pubDate>Sat, 02 Jan 2027 16:56:33 +0000</pubDate><link>https://news.ycombinator.com/item?id=51162049</link><dc:creator>pkrefta</dc:creator><comments>https://news.ycombinator.com/item?id=51162049</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51162049</guid></item><item><title><![CDATA[Secret Messages in the New York Times]]></title><description><![CDATA[
+<p>Article URL: <a href="https://glthr.com/secret-messages-in-the-new-york-times">https://glthr.com/secret-messages-in-the-new-york-times</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51161788">https://news.ycombinator.com/item?id=51161788</a></p>
+<p>Points: 104</p>
+<p># Comments: 23</p>
+]]></description><pubDate>Sat, 02 Jan 2027 16:34:03 +0000</pubDate><link>https://glthr.com/secret-messages-in-the-new-york-times</link><dc:creator>glth</dc:creator><comments>https://news.ycombinator.com/item?id=51161788</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51161788</guid></item><item><title><![CDATA[AI doesn't seem to have lifted productivity]]></title><description><![CDATA[
+<p>Article URL: <a href="https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity">https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51161766">https://news.ycombinator.com/item?id=51161766</a></p>
+<p>Points: 247</p>
+<p># Comments: 313</p>
+]]></description><pubDate>Sat, 02 Jan 2027 16:32:42 +0000</pubDate><link>https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity</link><dc:creator>michaelchisari</dc:creator><comments>https://news.ycombinator.com/item?id=51161766</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51161766</guid></item><item><title><![CDATA[France Wants More ID Checks. Its ID Agency Just Got Hacked. Again]]></title><description><![CDATA[
+<p>Article URL: <a href="https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks">https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51161166">https://news.ycombinator.com/item?id=51161166</a></p>
+<p>Points: 329</p>
+<p># Comments: 103</p>
+]]></description><pubDate>Sat, 02 Jan 2027 15:42:35 +0000</pubDate><link>https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks</link><dc:creator>g-b-r</dc:creator><comments>https://news.ycombinator.com/item?id=51161166</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51161166</guid></item><item><title><![CDATA[Old Dell Optiplex running 27B model at 15 tps]]></title><description><![CDATA[
+<p>Article URL: <a href="https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/">https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51160922">https://news.ycombinator.com/item?id=51160922</a></p>
+<p>Points: 115</p>
+<p># Comments: 80</p>
+]]></description><pubDate>Sat, 02 Jan 2027 15:19:13 +0000</pubDate><link>https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/</link><dc:creator>1broseidon</dc:creator><comments>https://news.ycombinator.com/item?id=51160922</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51160922</guid></item><item><title><![CDATA[Anthropic Apologizes for Sharing Claude Chat and Location Data]]></title><description><![CDATA[
+<p>Article URL: <a href="https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data">https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51160796">https://news.ycombinator.com/item?id=51160796</a></p>
+<p>Points: 94</p>
+<p># Comments: 45</p>
+]]></description><pubDate>Sat, 02 Jan 2027 15:07:19 +0000</pubDate><link>https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data</link><dc:creator>emrekayalar</dc:creator><comments>https://news.ycombinator.com/item?id=51160796</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51160796</guid></item><item><title><![CDATA[I don't get the 'Weight-Space Programming' hype]]></title><description><![CDATA[
+<p>Article URL: <a href="https://char.lt/blog/2027/01/on-weight-space-programming/">https://char.lt/blog/2027/01/on-weight-space-programming/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51160450">https://news.ycombinator.com/item?id=51160450</a></p>
+<p>Points: 90</p>
+<p># Comments: 59</p>
+]]></description><pubDate>Sat, 02 Jan 2027 14:31:53 +0000</pubDate><link>https://char.lt/blog/2027/01/on-weight-space-programming/</link><dc:creator>g0xA52A2A</dc:creator><comments>https://news.ycombinator.com/item?id=51160450</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51160450</guid></item><item><title><![CDATA[CP/M 2.2 on Physical Hardware]]></title><description><![CDATA[
+<p>Article URL: <a href="https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html">https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51160202">https://news.ycombinator.com/item?id=51160202</a></p>
+<p>Points: 31</p>
+<p># Comments: 6</p>
+]]></description><pubDate>Sat, 02 Jan 2027 14:10:34 +0000</pubDate><link>https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html</link><dc:creator>AlexeyBrin</dc:creator><comments>https://news.ycombinator.com/item?id=51160202</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51160202</guid></item><item><title><![CDATA[CoMaps release 2026.12.27 – Indoor maps]]></title><description><![CDATA[
+<p>Article URL: <a href="https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/">https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51159838">https://news.ycombinator.com/item?id=51159838</a></p>
+<p>Points: 288</p>
+<p># Comments: 80</p>
+]]></description><pubDate>Sat, 02 Jan 2027 13:29:44 +0000</pubDate><link>https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/</link><dc:creator>zerof1l</dc:creator><comments>https://news.ycombinator.com/item?id=51159838</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51159838</guid></item><item><title><![CDATA[3D cutaway of the USS Enterprise (NCC-1701-D)]]></title><description><![CDATA[
+<p>Article URL: <a href="https://42-decks.vercel.app/">https://42-decks.vercel.app/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51159201">https://news.ycombinator.com/item?id=51159201</a></p>
+<p>Points: 403</p>
+<p># Comments: 139</p>
+]]></description><pubDate>Sat, 02 Jan 2027 12:08:03 +0000</pubDate><link>https://42-decks.vercel.app/</link><dc:creator>NKosmatos</dc:creator><comments>https://news.ycombinator.com/item?id=51159201</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51159201</guid></item><item><title><![CDATA[Maple Mono 8: open-source rounded monospace font with variable weight]]></title><description><![CDATA[
+<p>Article URL: <a href="https://font.subf.dev/?v=8">https://font.subf.dev/?v=8</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51157653">https://news.ycombinator.com/item?id=51157653</a></p>
+<p>Points: 240</p>
+<p># Comments: 70</p>
+]]></description><pubDate>Sat, 02 Jan 2027 08:15:53 +0000</pubDate><link>https://font.subf.dev/?v=8</link><dc:creator>gpessia</dc:creator><comments>https://news.ycombinator.com/item?id=51157653</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51157653</guid></item><item><title><![CDATA[Blood language: More sweat and tears than proper benchmarking]]></title><description><![CDATA[
+<p>Article URL: <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156787">https://news.ycombinator.com/item?id=51156787</a></p>
+<p>Points: 721</p>
+<p># Comments: 283</p>
+]]></description><pubDate>Sat, 02 Jan 2027 05:49:21 +0000</pubDate><link>https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</link><dc:creator>ai_critic</dc:creator><comments>https://news.ycombinator.com/item?id=51156787</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51156787</guid></item><item><title><![CDATA[StarCraft Ghost Full Game Restored (Mostly)]]></title><description><![CDATA[
+<p>Article URL: <a href="https://ghost.hack.build">https://ghost.hack.build</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156201">https://news.ycombinator.com/item?id=51156201</a></p>
+<p>Points: 307</p>
+<p># Comments: 110</p>
+]]></description><pubDate>Sat, 02 Jan 2027 04:13:42 +0000</pubDate><link>https://ghost.hack.build</link><dc:creator>virgilvox</dc:creator><comments>https://news.ycombinator.com/item?id=51156201</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51156201</guid></item><item><title><![CDATA[Stewart Brand has died]]></title><description><![CDATA[
+<p><a href="https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-brand-dead.html" rel="nofollow">https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra...</a>, <a href="https://archive.ph/U14RQ" rel="nofollow">https://archive.ph/U14RQ</a><p><a href="http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html" rel="nofollow">http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht...</a></p>
+<hr>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51155532">https://news.ycombinator.com/item?id=51155532</a></p>
+<p>Points: 866</p>
+<p># Comments: 153</p>
+]]></description><pubDate>Sat, 02 Jan 2027 02:42:33 +0000</pubDate><link>https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html</link><dc:creator>loganfrederick</dc:creator><comments>https://news.ycombinator.com/item?id=51155532</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51155532</guid></item><item><title><![CDATA[2026 in LLMs: The year of tools in a loop]]></title><description><![CDATA[
+<p>Article URL: <a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">https://simonwillison.net/2027/Jan/1/2026-in-llms/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51154827">https://news.ycombinator.com/item?id=51154827</a></p>
+<p>Points: 416</p>
+<p># Comments: 216</p>
+]]></description><pubDate>Sat, 02 Jan 2027 01:14:47 +0000</pubDate><link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link><dc:creator>simonw</dc:creator><comments>https://news.ycombinator.com/item?id=51154827</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51154827</guid></item><item><title><![CDATA[Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work]]></title><description><![CDATA[
+<p>Article URL: <a href="https://spacexsi.com/legal/terms-of-service">https://spacexsi.com/legal/terms-of-service</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51152617">https://news.ycombinator.com/item?id=51152617</a></p>
+<p>Points: 508</p>
+<p># Comments: 115</p>
+]]></description><pubDate>Fri, 01 Jan 2027 21:44:14 +0000</pubDate><link>https://spacexsi.com/legal/terms-of-service</link><dc:creator>cwal37</dc:creator><comments>https://news.ycombinator.com/item?id=51152617</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51152617</guid></item><item><title><![CDATA[TRELLIS.3]]></title><description><![CDATA[
+<p>Article URL: <a href="https://microsoft.github.io/TRELLIS.3/">https://microsoft.github.io/TRELLIS.3/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51148915">https://news.ycombinator.com/item?id=51148915</a></p>
+<p>Points: 874</p>
+<p># Comments: 281</p>
+]]></description><pubDate>Fri, 01 Jan 2027 17:06:58 +0000</pubDate><link>https://microsoft.github.io/TRELLIS.3/</link><dc:creator>lasajar</dc:creator><comments>https://news.ycombinator.com/item?id=51148915</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51148915</guid></item><item><title><![CDATA[What if the bottleneck is software demand, not supply?]]></title><description><![CDATA[
+<p>Article URL: <a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51147917">https://news.ycombinator.com/item?id=51147917</a></p>
+<p>Points: 713</p>
+<p># Comments: 595</p>
+]]></description><pubDate>Fri, 01 Jan 2027 15:43:02 +0000</pubDate><link>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</link><dc:creator>lokicik</dc:creator><comments>https://news.ycombinator.com/item?id=51147917</comments><guid isPermaLink="false">https://news.ycombinator.com/item?id=51147917</guid></item></channel></rss>

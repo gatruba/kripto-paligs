@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+		>
+
+<channel>
+	<title>Blog &#8211; Hackaday</title>
+	<atom:link href="https://hackaday.com/blog/feed/" rel="self" type="application/rss+xml" />
+	<link>https://hackaday.com</link>
+	<description>Fresh hacks every day</description>
+	<lastBuildDate>Sat, 02 Jan 2027 10:22:02 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+<site xmlns="com-wordpress:feed-additions:1">156670177</site>	<item>
+		<title>This Kids Toy wants to Phone Home</title>
+		<link>https://hackaday.com/2027/01/02/this-kids-toy-wants-to-phone-home/</link>
+					<comments>https://hackaday.com/2027/01/02/this-kids-toy-wants-to-phone-home/#comments</comments>
+		
+		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 18:00:54 +0000</pubDate>
+				<category><![CDATA[Teardown]]></category>
+		<category><![CDATA[Toy Hacks]]></category>
+		<category><![CDATA[device security]]></category>
+		<category><![CDATA[firmware]]></category>
+		<category><![CDATA[reverse engineering]]></category>
+		<category><![CDATA[toy hack]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461896</guid>
+
+					<description><![CDATA[<div><img width="800" height="476" src="https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" fetchpriority="high" srcset="https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg 998w, https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg?resize=250,149 250w, https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg?resize=400,238 400w, https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg?resize=800,476 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1462035" data-permalink="https://hackaday.com/2027/01/02/this-kids-toy-wants-to-phone-home/toyphone_feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg" data-orig-size="998,594" data-comments-opened="1" data-image-title="toyphone_feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg?w=800" /></div>[Aaddrick Williams] set out to hack a toy phone gifted to his son into a controller for Home Assistant. What he found during the process validated his wife&#8217;s hesitation to <a href="https://hackaday.com/2027/01/02/this-kids-toy-wants-to-phone-home/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="476" src="https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" srcset="https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg 998w, https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg?resize=250,149 250w, https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg?resize=400,238 400w, https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg?resize=800,476 800w" sizes="(max-width: 800px) 100vw, 800px" data-attachment-id="1462035" data-permalink="https://hackaday.com/2027/01/02/this-kids-toy-wants-to-phone-home/toyphone_feat/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg" data-orig-size="998,594" data-comments-opened="1" data-image-title="toyphone_feat" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg?w=800" /></div><p>[Aaddrick Williams] set out to hack a toy phone gifted to his son into a controller for Home Assistant. What he <a href="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home" target="_blank">found during the process</a> validated his wife&#8217;s hesitation to connect it to their network.</p>
+<p><a href="https://hackaday.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-102809.png" target="_blank"><img decoding="async" data-attachment-id="1461909" data-permalink="https://hackaday.com/2027/01/02/this-kids-toy-wants-to-phone-home/screenshot-2027-01-01-102809/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-102809.png" data-orig-size="645,807" data-comments-opened="1" data-image-title="kidstoyphonehome" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-102809.png?w=500" class="size-medium wp-image-1461909 alignright" src="https://hackaday.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-102809.png?w=320" alt="bar chart and map of calls to domain" width="320" height="400" srcset="https://hackaday.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-102809.png 645w, https://hackaday.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-102809.png?resize=200,250 200w, https://hackaday.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-102809.png?resize=320,400 320w, https://hackaday.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-102809.png?resize=500,625 500w" sizes="(max-width: 320px) 100vw, 320px" /></a></p>
+<p>The first step was pulling the firmware from the toy and asking Claude to check for anything out of the ordinary. That search found a hidden program in the firmware &#8212; it was written to forward the SIM card&#8217;s mobile account identifier to a server and send text messages the server asks for!</p>
+<p>It gets better, or worse. There is a small detail in this covert feature: the software waits until the device has been running for twenty days before trying to phone home. We speculate that this is a way to pass initial active security checks. Incidentally, if you have access to the source code for a project, this strikes us as clear example of the importance of Static Application Security Testing (SAST).</p>
+<p>This particular device didn&#8217;t have a SIM card, so it wasn&#8217;t an immediate security concern. [Aaddrick] suspects this firmware might be used on other devices and was just adapted to this less capable toy. He didn&#8217;t stop there; he ran the firmware on a phone emulator on his PC to validate the functionality and even registered one of the domains it was trying to phone home to. [Aaddrick Williams] goes into great detail on his blog post about this Claude-assisted research.</p>
+<p>We are no strangers to news about <a href="https://hackaday.com/2017/03/22/shut-the-backdoor-more-iot-cybersecurity/">IoT security concerns</a> around here.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2027/01/02/this-kids-toy-wants-to-phone-home/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461896</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2027/01/toyphone_feat.jpg" medium="image">
+			<media:title type="html">toyphone_feat</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-102809.png?w=320" medium="image">
+			<media:title type="html">bar chart and map of calls to domain</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Turbocharge Your WHY 2025 Badge with a Power Tool</title>
+		<link>https://hackaday.com/2027/01/02/turbocharge-your-why-2025-badge-with-a-power-tool/</link>
+					<comments>https://hackaday.com/2027/01/02/turbocharge-your-why-2025-badge-with-a-power-tool/#comments</comments>
+		
+		<dc:creator><![CDATA[Jenny List]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 15:00:50 +0000</pubDate>
+				<category><![CDATA[PCB Hacks]]></category>
+		<category><![CDATA[Repair Hacks]]></category>
+		<category><![CDATA[ESP32-P4]]></category>
+		<category><![CDATA[psram]]></category>
+		<category><![CDATA[WHY2025]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461957</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461965" data-permalink="https://hackaday.com/2027/01/02/turbocharge-your-why-2025-badge-with-a-power-tool/why-speed-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="why-speed-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg?w=800" /></div>There will be few among those readers who have designed their own printed circuit boards who have not made an error or two in their routing. Often that means the <a href="https://hackaday.com/2027/01/02/turbocharge-your-why-2025-badge-with-a-power-tool/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg 800w, https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg?resize=400,225 400w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461965" data-permalink="https://hackaday.com/2027/01/02/turbocharge-your-why-2025-badge-with-a-power-tool/why-speed-featured/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg" data-orig-size="800,450" data-comments-opened="1" data-image-title="why-speed-featured" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg?w=800" /></div><p>There will be few among those readers who have designed their own printed circuit boards who have not made an error or two in their routing. Often that means the board doesn&#8217;t work, but sometimes these errors can show up in surprising ways. <a href="https://sebastius.github.io/why2025-tanmatsu/hardware/psram-voeding/" target="_blank">[Sebastius] found just such a problem</a> with the WHY 2025 hacker camp badge when investigating a speed issue. The PSRAM was running at about half the speed it should &#8212; but if you&#8217;ll excuse the pun, <em>why</em>?</p>
+<p>This badge features an ESP32-P4 microcontroller, mounted on an M.2 card such that the same module can be used in other projects. Inside a P4 is more than one die, the processor itself and the PSRAM storage, and it&#8217;s in the wiring to this that the problem lies. As you might expect for high speed logic it doesn&#8217;t run at the full 3.3 volts, instead it requires 1.8 volts for the full 200MHz. The WHY badge designers had routes the PSRAM power pin to 3.3 volts, at which the chip would run, but never at its top speed.</p>
+<p>There&#8217;s definitely an element of &#8220;There but for the grace of God go I&#8221; about this error, as we can see it&#8217;s a very easy one to make in a complex project such as this one. As to [Sebastius]&#8217;s fix, it involves drilling out a couple of vias and adding a bodge wire, for an immediate speed boost. If you have a steady hand and a WHY badge, you too can turbocharge it. Meanwhile, <a href="https://hackaday.com/2025/08/12/when-a-badge-misses-the-mark-why-2025/">this isn&#8217;t the first time this badge has appeared here</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2027/01/02/turbocharge-your-why-2025-badge-with-a-power-tool/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461957</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2027/01/why-speed-featured.jpg" medium="image">
+			<media:title type="html">why-speed-featured</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Click Companion to Satisfy the Mechanical Itch on the Go</title>
+		<link>https://hackaday.com/2027/01/02/click-companion-to-satisfy-the-mechanical-itch-on-the-go/</link>
+					<comments>https://hackaday.com/2027/01/02/click-companion-to-satisfy-the-mechanical-itch-on-the-go/#comments</comments>
+		
+		<dc:creator><![CDATA[Ian Bos]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[fidget]]></category>
+		<category><![CDATA[fidget toy]]></category>
+		<category><![CDATA[mechanical keyboard]]></category>
+		<category><![CDATA[mechanical switch]]></category>
+		<category><![CDATA[virtual pet]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461969</guid>
+
+					<description><![CDATA[<div><img width="800" height="498" src="https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png 1000w, https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png?resize=250,156 250w, https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png?resize=400,249 400w, https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png?resize=800,498 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461973" data-permalink="https://hackaday.com/2027/01/02/click-companion-to-satisfy-the-mechanical-itch-on-the-go/pocketpet-3/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png" data-orig-size="1000,623" data-comments-opened="1" data-image-title="pocketpet" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png?w=800" /></div>There’s not much more satisfying than the good ole’ click from a mechanical keyboard. Ever had an itch to bring the keyboard with you? Probably not, but why not just <a href="https://hackaday.com/2027/01/02/click-companion-to-satisfy-the-mechanical-itch-on-the-go/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="498" src="https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png 1000w, https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png?resize=250,156 250w, https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png?resize=400,249 400w, https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png?resize=800,498 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461973" data-permalink="https://hackaday.com/2027/01/02/click-companion-to-satisfy-the-mechanical-itch-on-the-go/pocketpet-3/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png" data-orig-size="1000,623" data-comments-opened="1" data-image-title="pocketpet" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png?w=800" /></div><p>There’s not much more satisfying than the good ole’ click from a mechanical keyboard. Ever had an itch to bring the keyboard with you? Probably not, but why not just a couple of the keys? Even better, let&#8217;s make the keys control some fun games! That’s what the <a href="https://hackaday.io/project/207873-click-companion" target="_blank">Click Companion from [Prajjwal Uprety]</a> is, a fun open source fidget for your mechanical itch.</p>
+<p>The Click Companion contains not just the mechanical keys, but also a display that you can interact with. More small games than you could ever play in your lifetime is something that we are used to on all of our cellular devices. However, the Click Companion is meant to remove your eyes from the digital tablet and allow you to fidget with something more tactile.</p>
+<p>When first looking at the small Companion you might initially think of the pocket pets of old, and it’s not all that removed. Even better, why not make it hold the pet you want yourself? All the files needed to do just that can be <a href="https://github.com/prajjwalprajjwal/Click" target="_blank">found in the project&#8217;s GitHub repository</a>. And if this doesn’t tickle your fancy enough, check out this pocket pet that responds to <a href="https://hackaday.com/2025/12/16/virtual-pet-responds-to-wifi/">WiFi networks</a>!</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2027/01/02/click-companion-to-satisfy-the-mechanical-itch-on-the-go/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461969</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2027/01/pocketpet_95a461-e1798838512375.png" medium="image">
+			<media:title type="html">pocketpet</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Open Source DIY Smart Candle</title>
+		<link>https://hackaday.com/2027/01/02/open-source-diy-smart-candle/</link>
+					<comments>https://hackaday.com/2027/01/02/open-source-diy-smart-candle/#comments</comments>
+		
+		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 09:00:59 +0000</pubDate>
+				<category><![CDATA[home hacks]]></category>
+		<category><![CDATA[LED Hacks]]></category>
+		<category><![CDATA[esphome]]></category>
+		<category><![CDATA[home-assistant]]></category>
+		<category><![CDATA[LED candle]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461864</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png 1296w, https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461888" data-permalink="https://hackaday.com/2027/01/02/open-source-diy-smart-candle/homeassistantledcandle-feature/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png" data-orig-size="1296,729" data-comments-opened="1" data-image-title="HomeAssistantLEDCandle-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png?w=800" /></div>There is no shortage of LED candle options, but what if you want to control one via your Home Assistant? [Localized Tech] set out to solve this problem. [Localized Tech] <a href="https://hackaday.com/2027/01/02/open-source-diy-smart-candle/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png 1296w, https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461888" data-permalink="https://hackaday.com/2027/01/02/open-source-diy-smart-candle/homeassistantledcandle-feature/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png" data-orig-size="1296,729" data-comments-opened="1" data-image-title="HomeAssistantLEDCandle-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png?w=800" /></div><p>There is no shortage of LED candle options, but what if you want to control one via your Home Assistant? [Localized Tech] set out to <a href="https://github.com/LocalizedTech/rgb-candle" target="_blank">solve this problem</a>.</p>
+<p><a href="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-design.png" target="_blank"><img loading="lazy" decoding="async" data-attachment-id="1461887" data-permalink="https://hackaday.com/2027/01/02/open-source-diy-smart-candle/homeassistantledcandle-design/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-design.png" data-orig-size="779,670" data-comments-opened="1" data-image-title="HomeAssistantLEDCandle-design" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-design.png?w=727" class="size-medium wp-image-1461887 alignright" src="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-design.png?w=400" alt="diagram of project" width="400" height="344" srcset="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-design.png 779w, https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-design.png?resize=250,215 250w, https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-design.png?resize=400,344 400w, https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-design.png?resize=727,625 727w" sizes="auto, (max-width: 400px) 100vw, 400px" /></a></p>
+<p>[Localized Tech] has created an open-source LED candle in the standard tea-light form factor that is running on ESPHome over the Thread mesh network. AI agents were used to design the firmware, enclosure, LED &#8220;flame&#8221; diffuser, and the electronics layout.</p>
+<p>We are happy to see that the human in this project was still needed. AI agents are not perfect, and [Localized Tech] had to intervene with a pen and paper to assist &#8212; while noting that AI agents also can&#8217;t solder. The prototype is built on protoboard in standard hacker high fashion. We love it.</p>
+<p>The enclosure needed some improvements, and after more prompting things were looking great. The project is released under the MIT license, and there are plans to produce a proper PCB soon.</p>
+<p>If this LED candle isn&#8217;t realistic enough for you then <a href="https://hackaday.com/2019/03/15/this-super-realistic-led-candle-is-smoking-hot/">check out this project</a>.</p>
+<p><span id="more-1461864"></span></p>
+<p><iframe loading="lazy" title="I Couldn&amp;apos;t Find a Smart Candle, So I Built One (And You Can Too)" width="800" height="450" src="https://www.youtube.com/embed/YjJv2ObKNtg?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2027/01/02/open-source-diy-smart-candle/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461864</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png" medium="image">
+			<media:title type="html">HomeAssistantLEDCandle-feature</media:title>
+		</media:content>
+
+		<media:content url="https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-design.png?w=400" medium="image">
+			<media:title type="html">diagram of project</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Eight Bits, Eight CPUs, One Mini-Mainframe</title>
+		<link>https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/</link>
+					<comments>https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/#comments</comments>
+		
+		<dc:creator><![CDATA[Tyler August]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 06:00:28 +0000</pubDate>
+				<category><![CDATA[Retrocomputing]]></category>
+		<category><![CDATA[CP/M]]></category>
+		<category><![CDATA[mainframe computer]]></category>
+		<category><![CDATA[mini mainframe]]></category>
+		<category><![CDATA[zilog z180]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461939</guid>
+
+					<description><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg 1280w, https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461944" data-permalink="https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/minimainframe-z80-scottbaker/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg" data-orig-size="1280,720" data-comments-opened="1" data-image-title="MiniMainframe-Z80-scottBaker" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg?w=800" /></div>Back in the day, mainframes were, generally speaking, huge, expensive, mutli-user machines that took up whole server rooms. There&#8217;d be a processor in one cabinet, storage in another, and so <a href="https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="450" src="https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg?w=800" class="attachment-large size-large wp-post-image" alt="" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg 1280w, https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg?resize=800,450 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461944" data-permalink="https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/minimainframe-z80-scottbaker/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg" data-orig-size="1280,720" data-comments-opened="1" data-image-title="MiniMainframe-Z80-scottBaker" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg?w=800" /></div><p>Back in the day, mainframes were, generally speaking, huge, expensive, mutli-user machines that took up whole server rooms. There&#8217;d be a processor in one cabinet, storage in another, and so on. [Scott Baker]&#8217;s <a href="https://www.smbaker.com/scotts-mini-mainframe-computer" target="_blank">Zilog-based mini-mainframe</a> doesn&#8217;t have much in common with one of those giants, except for the architecture. With eight Z180 processors sharing memory, storage and serial connections, [Scott] can have CP/M running in terminals for the whole office!</p>
+<p>No, he&#8217;s not using the venerable Z80, but the Z180 is compatible enough to be able to run CP/M and all the professional software people came up with for Zilog&#8217;s most famous CPU&#8211; but with the added benefit of memory management and a few other extras. Strictly speaking, the shared bus architecture [Scott] has plugged his CPU boards into isn&#8217;t restricted to the Z180&#8211; or Z80&#8211; but that&#8217;s what he&#8217;s using for now. If he decides eight bits aren&#8217;t enough, the Z8000 is right there to bring this mainframe into the 1980s with an astonishing 16-bits.</p>
+<p>Aside from the custom CPU daughter-boards, the backplane also holds PCBs that provide the shared terminal connections, shared memory&#8211; including compact flash and a floppy controller&#8211; and of course an arbiter board that shepherds the bus and keeps all the CPUs in line. If you want to give your action figures a scaled mainframe with real capacity, [Scott] has the whole project open-sourced and well-documented<a href="https://github.com/sbelectronics/mainframe" target="_blank"> on his GitHub</a>. Or you can just watch [Scott]&#8217;s video to live vicariously through the good doctor.</p>
+<p>The GitHub doesn&#8217;t mention [Scott]&#8217;s <a href="https://hackaday.com/2026/04/12/who-had-new-os-for-the-z80-on-their-2026-bingo-card/">homebrew Z80 operating system</a>, but the combination of homebrew computer with homebrew OS has got to be hard to resist, especially when both come from a luminary like [Scott Baker]. If not that, <a href="https://hackaday.com/2017/04/16/z80-fuzix-is-like-old-fashioned-unix/">Fuzix might be another alternative to CP/M</a>.</p>
+<p><span id="more-1461939"></span></p>
+<p><iframe loading="lazy" title="DIY Mainframe computer with eight Z80 / Z180 CPUs. Retro / Vintage Computing project." width="800" height="450" src="https://www.youtube.com/embed/izqHdwMnU7g?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461939</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg" medium="image">
+			<media:title type="html">MiniMainframe-Z80-scottBaker</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Passively Detecting Airplanes with Weather Radar</title>
+		<link>https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/</link>
+					<comments>https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/#comments</comments>
+		
+		<dc:creator><![CDATA[Aaron Beckendorf]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 03:00:56 +0000</pubDate>
+				<category><![CDATA[Radio Hacks]]></category>
+		<category><![CDATA[ads-b]]></category>
+		<category><![CDATA[aircraft detection]]></category>
+		<category><![CDATA[doppler radar]]></category>
+		<category><![CDATA[passive radar]]></category>
+		<category><![CDATA[radar]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1460781</guid>
+
+					<description><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png?w=800" class="attachment-large size-large wp-post-image" alt="A greyscale topographic map is shown, with several sections highlighted in a color scheme shading from blue through red. A white dot near the center is labeled “You” and is surrounded by concentric rings." style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png 1440w, https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png?resize=800,449 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461959" data-permalink="https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/passive_radar/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png" data-orig-size="1440,809" data-comments-opened="1" data-image-title="passive_radar" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png?w=800" /></div>The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s <a href="https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="800" height="449" src="https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png?w=800" class="attachment-large size-large wp-post-image" alt="A greyscale topographic map is shown, with several sections highlighted in a color scheme shading from blue through red. A white dot near the center is labeled “You” and is surrounded by concentric rings." style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png 1440w, https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png?resize=250,140 250w, https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png?resize=400,225 400w, https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png?resize=800,449 800w" sizes="auto, (max-width: 800px) 100vw, 800px" data-attachment-id="1461959" data-permalink="https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/passive_radar/" data-orig-file="https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png" data-orig-size="1440,809" data-comments-opened="1" data-image-title="passive_radar" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png?w=800" /></div>
+<p class="wp-block-paragraph">The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s case, an independent <a href="https://beala.substack.com/p/my-250-kilowatt-home-radar-system" target="_blank">weather radar station’s</a> transmitter.</p>
+<p>This particular radar station monitors weather around an airport, which means plenty of aircraft to detect, and operates at 5.6 GHz, inside the frequency range of the QuadRF SDR [Alex] used. [Alex] monitors the time at which a radar pulse was detected, then the time of an echo’s arrival. This gives the difference in path length, which allows him to calculate an ellipse of possible target positions. The intersection between this ellipse and the direction in which the radar was pointing gives the exact position.</p>
+<p>To form an accurate image, it’s important to know exactly when the pulses were emitted, which is difficult because the receiver can&#8217;t directly detect them when the radar is pointed away from it, and the pattern of transmitted pulses sometimes changes mid-sweep. Fortunately, some nearby mountains reflect the signal, and these echoes can help keep track of the pulse pattern. To keep track of moving objects, the receiver uses the echo’s Doppler frequency shift to calculate velocity. This is harder than it might seem: due to the short pulse length of about 1.1 µs, the Fourier uncertainty principle means that the echoes have a bandwidth of about one megahertz, which makes it very hard to detect a shift of a few hundred or thousand hertz. However, even a single object produces a series of echoes, which can be combined to recover the real Doppler shift.</p>
+<p>In the end, [Alex] was able to recover a signal in 82 degrees out of the radar station’s full rotation, and his aircraft detections agreed with ADS-B data about 84% of the time. Some odd signals suggest that this signal might even be detecting the rotational speed of airplane propellers, though [Alex] hadn’t confirmed this.</p>
+<p>For more on the principles of passive radar, check out <a href="https://hackaday.com/2026/04/12/passive-radar-explained/">this explainer</a>, or <a href="https://hackaday.com/2024/04/29/diy-passive-radar-system-verifies-ads-b-transmissions/">this software</a> designed for similar systems. If you’re interested in the SDR used, we <a href="https://hackaday.com/2026/06/20/seeing-the-world-in-radio-waves-with-the-quadrf/">covered the QuadRF</a> back when it came out.</p>
+<p>Thanks to [Dave] for the tip!</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1460781</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png" medium="image">
+			<media:title type="html">passive_radar</media:title>
+		</media:content>
+	</item>
+		<item>
+		<title>Old School No Code Animated LED Sign</title>
+		<link>https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/</link>
+					<comments>https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/#comments</comments>
+		
+		<dc:creator><![CDATA[Jeremy Geppert]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 00:00:21 +0000</pubDate>
+				<category><![CDATA[LED Hacks]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[1970s design]]></category>
+		<category><![CDATA[555]]></category>
+		<category><![CDATA[led matrix display]]></category>
+		<category><![CDATA[NE555]]></category>
+		<category><![CDATA[should have used a 555]]></category>
+		<guid isPermaLink="false">https://hackaday.com/?p=1461767</guid>
+
+					<description><![CDATA[<div><img width="752" height="423" src="https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png?w=752" class="attachment-large size-large wp-post-image" alt="led matrix sign" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png 752w, https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png?resize=400,225 400w" sizes="auto, (max-width: 752px) 100vw, 752px" data-attachment-id="1461777" data-permalink="https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/nocodeledsign-feature/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png" data-orig-size="752,423" data-comments-opened="1" data-image-title="NoCodeLEDSign-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png?w=752" /></div>Do you like soldering piles of through hole components? Do you scoff at using modern microcontrollers for every project? Do you like LEDs?  If you answered yes to any of <a href="https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/" class="read-more">&#8230;read more</a>]]></description>
+										<content:encoded><![CDATA[<div><img width="752" height="423" src="https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png?w=752" class="attachment-large size-large wp-post-image" alt="led matrix sign" style="margin: 0 auto; margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png 752w, https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png?resize=250,141 250w, https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png?resize=400,225 400w" sizes="auto, (max-width: 752px) 100vw, 752px" data-attachment-id="1461777" data-permalink="https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/nocodeledsign-feature/" data-orig-file="https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png" data-orig-size="752,423" data-comments-opened="1" data-image-title="NoCodeLEDSign-feature" data-image-description="" data-image-caption="" data-large-file="https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png?w=752" /></div><p>Do you like soldering piles of through hole components? Do you scoff at using modern microcontrollers for every project? Do you like LEDs?  If you answered yes to any of those questions then <a href="https://www.instructables.com/I-Love-GENOA-No-Code-Animated-LED-Matrix-Sign-Pure" target="_blank">this project</a> by [Sergio Ghirardelli] just might be for you.</p>
+<p>While most of us might be tempted to use an addressable RGB LED matrix and a ESP32, [Sergio Ghirardelli] opted for an old school approach using components that were available 50 years ago; and yes it even uses a 555! In the project tutorial the sign pays homage to [Sergio Ghirardelli]&#8217;s hometown and favorite soccer team. However, it has been designed as a customizable LED matrix board. You can spell out whatever you like in LEDs and then animate it if desired. Just be sure to get the polarity right on ALL the LEDs. There is a current regulation circuit for each matrix that allows for setting the LEDs intensity for each matrix evenly across the sign.</p>
+<p>A complete list of components including the Gerber files and a STL file for a 3D printed stand are listed on the <a href="https://www.instructables.com/I-Love-GENOA-No-Code-Animated-LED-Matrix-Sign-Pure" target="_blank">Instructables project page</a>.</p>
+<p>If that is too much soldering then maybe <a href="https://hackaday.com/2018/10/27/custom-led-signage-from-household-items/">this LED sign</a> is for you.</p>
+<p><span id="more-1461767"></span></p>
+<p><iframe loading="lazy" title="No Code, No MCU! DIY Animated LED Sign with 70s Chips (NE555 &amp; 74HC595) #shorts" width="800" height="450" src="https://www.youtube.com/embed/pmKnqfW8Aak?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1461767</post-id>
+		<media:thumbnail url="https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png" />
+		<media:content url="https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png" medium="image">
+			<media:title type="html">NoCodeLEDSign-feature</media:title>
+		</media:content>
+	</item>
+	</channel>
+</rss>

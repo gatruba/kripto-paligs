@@ -1,0 +1,1 @@
+{"error":["EQuery:Invalid asset pair"]}
